@@ -141,13 +141,3 @@ Then the same two steps, from the repository root:
 ./docker-check.sh verify vnull     # full verification
 ./docker-check.sh verify zero12v
 ```
-
-## Licences
-
-The proof sources and tools written for this project are under the MIT licence
-(`LICENSE`). The LPS model and generator keep their MIT licence (in their
-folders). Each proof root's `licenses/` folder holds the licences of the
-material it embeds or derives from: FFmpeg (the harness binaries and the image
-data transcribed from them are built from FFmpeg at the pinned commits, with
-source at https://git.ffmpeg.org/ffmpeg.git) and the upstream proof
-contributions.

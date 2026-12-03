@@ -23,3 +23,14 @@ SOFTWARE.
 This licence covers new repository tooling. Copied proofs and the harness
 binaries retain their respective upstream licences and notices in their
 headers, LICENSES/ and harnesses/manifest.json.
+
+--------------------------------------------------------------------------------
+
+Scope of this licence and third-party material
+
+The proof sources and tools written for this project are under the MIT licence
+above. The LPS model and generator keep their MIT licence (in their folders).
+Each proof root's licenses/ folder holds the licences of the material it embeds
+or derives from: FFmpeg (the harness binaries and the image data transcribed
+from them are built from FFmpeg at the pinned commits, with source at
+https://git.ffmpeg.org/ffmpeg.git) and the upstream proof contributions.
