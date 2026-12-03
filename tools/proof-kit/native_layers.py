@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+"""Layer lint for a native proof root that declares layers in layers.json.
+
+Checks (each fails the run):
+  1. every maintained .v/.hex source belongs to exactly one declared layer;
+  2. imports only point at the same layer or a layer listed before it in "order";
+     a module of a layer in "no_direct_model" must not Require LinuxProcessSemantics.*
+     unless it is listed under "model_import_exceptions" with a reason;
+  3. address hygiene: no numeric literal (hex, or decimal of 5+ digits) that falls
+     inside the ELF's loaded ranges appears in code (comments stripped) of a layer in
+     "address_free", unless the exact literal is listed under "literal_exceptions";
+  4. generated files (layer "generated": true) start with the GENERATED header whose
+     inputs digest equals regeneration.json's.
+It reports, for information, how many modules in each layer import the model directly.
+This is a source lint, not a semantic boundary proof.
+"""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import re
+import struct
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from native_check import code_only  # noqa: E402
+from native_project import paths  # noqa: E402
+
+REQUIRE = re.compile(r'(?:From\s+([\w.]+)\s+)?Require\s+(?:Import\s+|Export\s+)?([\w.\s]*?\w)\.(?=\s|$)')
+
+
+def loaded_ranges(binary):
+    raw = Path(binary).read_bytes()
+    phoff = struct.unpack_from('<Q', raw, 32)[0]
+    phsize, phnum = struct.unpack_from('<HH', raw, 54)
+    out = []
+    for i in range(phnum):
+        kind, _, _, base, _, _, size, _ = struct.unpack_from('<IIQQQQQQ', raw, phoff + i * phsize)
+        if kind == 1:
+            out.append((base, base + size))
+    return out
+
+
+def layer_of(rel, layers):
+    hits = [name for name, spec in layers.items() if any(rel == p or (p.endswith('/') and rel.startswith(p)) for p in spec['paths'])]
+    # The most specific (longest) prefix wins so a file can be carved out of a folder.
+    if len(hits) > 1:
+        best = max(hits, key=lambda n: max(len(p) for p in layers[n]['paths'] if rel == p or (p.endswith('/') and rel.startswith(p))))
+        return best
+    return hits[0] if hits else None
+
+
+def convention_errors(spec):
+    """V is optional for pending-only/legacy roots; when declared keep D hygiene."""
+    if 'V-verdicts' not in spec['layers'] and 'V-verdicts' not in spec['order']:
+        return []
+    errors = []
+    order = spec['order']
+    required = ('D-composition', 'L-checker', 'V-verdicts', 'G-gates')
+    if any(name not in spec['layers'] or order.count(name) != 1 for name in required):
+        return ['V-verdicts requires D-composition, L-checker, V-verdicts and G-gates exactly once']
+    if [order.index(name) for name in required] != sorted(order.index(name) for name in required):
+        errors.append('required layer order: D-composition < L-checker < V-verdicts < G-gates')
+    for key in ('no_direct_model', 'address_free'):
+        if 'V-verdicts' not in spec.get(key, []):
+            errors.append('V-verdicts must be in ' + key)
+    return errors
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--root', type=Path, required=True)
+    args = parser.parse_args()
+    root = args.root.resolve()
+    spec = json.loads((root / 'layers.json').read_text())
+    layers, order = spec['layers'], spec['order']
+    mapping = json.loads((root / 'module-map.json').read_text())
+    project = json.loads((root / 'project.json').read_text())['build']
+    theories = project['theories']
+    # logical module name -> source path
+    logical = {}
+    for b in mapping['bindings']:
+        t = Path(b['target'])
+        if t.suffix != '.v':
+            continue
+        name = theories.get(t.parts[1], None)
+        if name is None:
+            name = theories.get('/'.join(t.parts[1:3]))
+        if name is None:
+            continue
+        logical[name + '.' + '.'.join(t.with_suffix('').parts[2:])] = b['source']
+    by_suffix = {}
+    for n, s in logical.items():
+        by_suffix.setdefault(n.split('.')[-1], []).append((n, s))
+    errors, model_imports = convention_errors(spec), {}
+    ranges = loaded_ranges(paths(root)['binary'])
+    regen = json.loads((root / 'regeneration.json').read_text())
+    digest = hashlib.sha256(json.dumps(regen['inputs'], sort_keys=True).encode()).hexdigest()
+    sources = sorted(str(p.relative_to(root)) for top in ('theories', 'audits') for p in (root / top).rglob('*')
+                     if p.suffix in ('.v', '.hex') and p.is_file())
+    for rel in sources:
+        layer = layer_of(rel, layers)
+        if layer is None:
+            errors.append('no layer: ' + rel)
+            continue
+        if rel.endswith('.hex'):
+            continue
+        text = (root / rel).read_text()
+        if layers[layer].get('generated'):
+            if not text.startswith('(* GENERATED by tools/ffmpeg-main/regenerate_image.py') or digest not in text.split('\n', 2)[1]:
+                errors.append('generated file without current header: ' + rel)
+        code = re.sub(r'\(\*.*?\*\)', ' ', text, flags=re.S) if layers[layer].get('generated') else code_only(text)
+        rank = order.index(layer)
+        for frm, mods in REQUIRE.findall(code):
+            for mod in mods.split():
+                full = (frm + '.' + mod) if frm else mod
+                # Do not permit a metadata reorder/reclassification to grant D -> CertLazy.
+                if layer == 'D-composition' and 'CertLazy' in full.split('.'):
+                    errors.append('D-composition must not import CertLazy: %s (%s)' % (rel, full))
+                if full.startswith(('LinuxProcessSemantics', 'Stdlib', 'Coq', 'Corelib', 'stdpp', 'Ltac2', 'Flocq', 'ReadFile')):
+                    if full.startswith('LinuxProcessSemantics'):
+                        model_imports.setdefault(layer, set()).add(rel)
+                        if layer in spec.get('no_direct_model', []) and rel not in spec.get('model_import_exceptions', {}):
+                            errors.append('direct model import in %s layer: %s (%s)' % (layer, rel, full))
+                    continue
+                if full.startswith('ProofKit'):
+                    continue  # shared library (model backend or generic); its own checks apply
+                cands = [logical[full]] if full in logical else [s for n, s in by_suffix.get(full.split('.')[-1], []) if n.endswith('.' + full) or (frm and n.startswith(frm + '.') and n.endswith('.' + mod))]
+                for target in cands[:1]:
+                    tl = layer_of(target, layers) if not target.startswith('@') else None
+                    if layer == 'D-composition' and (tl == 'L-checker' or '/CertLazy/' in target):
+                        errors.append('D-composition must not import checker source: %s (%s)' % (rel, target))
+                    if tl and order.index(tl) > rank:
+                        errors.append('%s (%s) imports %s (%s)' % (rel, layer, target, tl))
+        if layer in spec.get('address_free', []):
+            for match in re.finditer(r'(?<![\w.])(0x[0-9a-fA-F]+|\d{5,})(?!\w)', code):
+                value = int(match[1], 0)
+                if any(lo <= value < hi for lo, hi in ranges) and match[1] not in spec.get('literal_exceptions', {}).get(rel, []):
+                    errors.append('address-like literal %s in %s layer: %s' % (match[1], layer, rel))
+    for layer in order:
+        print('layer %-12s modules importing the model directly: %d' % (layer, len(model_imports.get(layer, ()))))
+    if errors:
+        print('\n'.join('FAIL: ' + e for e in errors))
+        raise SystemExit(1)
+    print('PASS: %d sources in %d layers; import direction, model-import and address hygiene rules hold' % (len(sources), len(order)))
+
+
+if __name__ == '__main__':
+    main()

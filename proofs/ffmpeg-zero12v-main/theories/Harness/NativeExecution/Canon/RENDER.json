@@ -1,0 +1,128 @@
+{
+ "tool": "stage_canon.py",
+ "tool_sha256": "6fdeb65c11c682f737dc8c77008b6d76863840e4d40654e524c079e91d0b0eba",
+ "templates": "proof-kit/theories/FFmpeg/Composition/CanonRev3",
+ "template_set_sha256": "e81d16f34af409753f52d0a2ed780b47aea66408f5e85e7ab6b60150931ff26e",
+ "review_status": "reviewed",
+ "installed_form_set_sha256": "e81d16f34af409753f52d0a2ed780b47aea66408f5e85e7ab6b60150931ff26e",
+ "binary": "ZERO12V_fuzzer",
+ "tag": "ZERO12V",
+ "files": {
+  "GbFmt": {
+   "template_sha256": "ec1f457403f39b17b7b4d59d8514b5b002bf85ecb29a51cd7ff5d6ea84f93b00",
+   "rendered_sha256": "bc4d23a7135c6341532a5a7394c73243f4eef4f513417529ad18f4293682b475"
+  },
+  "Fg2SpecP": {
+   "template_sha256": "51877d1f955e2935b55b34eb9e35d2634f6f13ef3fffcb8f2bbaefd1f2674046",
+   "rendered_sha256": "dcd1bec58e8f98899de148782d4c6614841f782a591f3d18a3fcc695f90d7c32"
+  },
+  "FfgbP": {
+   "template_sha256": "a7b5ca2aaf783811e16daa61660dc3070f67dcec1b3fd1575c94df676d3e47e3",
+   "rendered_sha256": "1f09d25b019bce47787d15c17f85f821f32889c4c99b3edca47ee61bd9cb4989"
+  },
+  "DecCanon": {
+   "template_sha256": "56438efd44922e107be540c0882286f2188c90cf42231895abb5dcdb14571143",
+   "rendered_sha256": "aca87040aff4e5ae53ebfc3a7ef5134292693aff41ca6cc9d4bc5987494b77d2"
+  },
+  "DecCanonGp": {
+   "template_sha256": "cc5d81fd6539f093c75604322732d78e714e4a4ff93b12bac1818d123a51713c",
+   "rendered_sha256": "0b91c6b0785ec5380d067755674927550e544e2f1a3230cbe8bd13cfa0dccdad"
+  },
+  "DecCanonX": {
+   "template_sha256": "b1e57401c42bfe7c4db61972194f07f83a941e0ed193126e8663f7ddceefa0e3",
+   "rendered_sha256": "d396c6cf962dc3fdbddce37b416017e07306e9845bb27bb59af6f47c5bef74af"
+  },
+  "CanonV": {
+   "template_sha256": "4a3e3a104c07cba87879185ff7314b7b1a2c7c3ee73b258b248ad4a823db38bb",
+   "rendered_sha256": "d977bb757a502bd3075faaf63208e0e3b7a253f53cd1d86d3d3296aa101b82bb"
+  },
+  "OkHelpP": {
+   "template_sha256": "28b54d2933a95d2811dca7267844977232b56d2e0954ac2466f49f04195f995e",
+   "rendered_sha256": "b3e335e92842fc26e142925ca8a6ccb28372141c31a03740e7cbf6769642d99e"
+  },
+  "OkAdP": {
+   "template_sha256": "4650efe0ed0d4b78327f897c0da25dc4125d51a56212d5161229a89c6ee0f301",
+   "rendered_sha256": "ca4c605a61e3057fed63f36987c882a4f132629d87581a9ac0f779ce366b799e"
+  },
+  "HeldP": {
+   "template_sha256": "8c2b3eca5381f27bdfb53da9757f29475c11bb3251d2cb9e89355c1049637c4c",
+   "rendered_sha256": "b2c7f0068deab5d6398337a865dd4f62891a2251e5767703a7640c9093d01f02"
+  },
+  "FfgbEP": {
+   "template_sha256": "6a91f1a484736a8d7447372c2a5dafb415ac3150436a78e7bb846e62ad12cba6",
+   "rendered_sha256": "fe06929a32763a1c1563dc4d061db100ca419dfe27458577a06cfa08784c18d4"
+  },
+  "ChkP": {
+   "template_sha256": "cdb667c312e108e19d3c8cd35054fc75ad717e3c4a101002676005c4ee6555b7",
+   "rendered_sha256": "e18cfeb055a94ef07a68f6dca7e89ee7d87b7625a4a32c99e505ae01d39761c6"
+  },
+  "RuleQ": {
+   "template_sha256": "0ca9c46b895565c05b776be9ce6cfd7201036efd710022450a712a57d2f81a43",
+   "rendered_sha256": "5e7c67f11026321f1285bc3c5077e3988560380587a87a479b9726c5e7e11bf9"
+  },
+  "PreP": {
+   "template_sha256": "c3e2a5a7327cf3c6c31c27ad10f468e7f6bf9330b53b1af9e71413313cbc99a6",
+   "rendered_sha256": "0667bb7c6ce0631636ecaf794945a2b6862bd04d5ba9dc56fbd9e74754e4d3a2"
+  },
+  "FailP": {
+   "template_sha256": "a85934fa5c4cd5cacfa711de8dacf6f4c09bd68974fd324d74294e76cee6091b",
+   "rendered_sha256": "40a98729bc133b2bedaca5b8d22189d67e65834582db254436973f046490a98b"
+  },
+  "CanonWG": {
+   "template_sha256": "4789de256d5cb69341b17806bf817b642e59ba7c4d2cd938170326d856a20ab1",
+   "rendered_sha256": "569233960095d7268fbe28a221aaa6a2485347bd052d39133881f61c01192d11"
+  },
+  "GuardP": {
+   "template_sha256": "b975f606026e3a2879596c85ce90d838dd8e31d3e125146d19c4c67f2fb64895",
+   "rendered_sha256": "4082f147cc93c0dd86d87207798d3bd4fe405dea1f15cd5bab5d12ef5e95c70f"
+  },
+  "CanonGp": {
+   "template_sha256": "a734e08eb911da8e81ffce64112a43b090b7ea3c884ad61892e9d3eb1ab395fc",
+   "rendered_sha256": "a8dcd422ac44f4b8ce4e85d4fe42af222e84f42c256e1cd146b8340f710b9213"
+  },
+  "CanonWX": {
+   "template_sha256": "ffac1d59ec37a80ecf6916cf8bab7731a26ef65b54368e161b715269db5d4ba6",
+   "rendered_sha256": "ec8e9e121efdcd9714844458875b5b8f58d8c7eabdcb3e915dd9bb22804db61c"
+  },
+  "DecCanonLibU": {
+   "template_sha256": "e6cb2199e827f92b6d10a3c16345022c3af92fd89b4d5864f27c50e51a607018",
+   "rendered_sha256": "507fe76fe0fea554ac7898c672a074c85fa6d349584c46b9551b18e5738395d9"
+  },
+  "LibRsuNull": {
+   "template_sha256": "351f37e23a211b44b3016db659bd59ce086f1c88abf65bd0abe9a1ed4e28fa9a",
+   "rendered_sha256": "4178ebe91bdd256c7d445f43b1c006f8444187d3ba0a5a843f6c9413ea95c89b"
+  },
+  "LibRsu": {
+   "template_sha256": "c5fd8263478ff950a74a60d207fb8111958ac3ec6e4f7fbe22d3ea22f47fb45c",
+   "rendered_sha256": "6aa726161a456dbe3655bd580ed8368d0dd45cfaa4475e425fe8a947130ebc4a"
+  },
+  "LibMv": {
+   "template_sha256": "864067b9b1083eaf89fca9c9e7473e6dfeda8f44e6220e7513591dd398629cd8",
+   "rendered_sha256": "155f379d912262dbb3b85ac927b43c78e7f106cfae014c6e1b4d97aff0fe2455"
+  },
+  "LibCrop": {
+   "template_sha256": "08e61458ad8ec9cbd63f7c3c36f2df66482689d52fcbaea9473e43279267baf1",
+   "rendered_sha256": "9678f93de6b990a24343be44fea851f72a11b8b599a2de7495a5b176058bbd69"
+  },
+  "LibCropC": {
+   "template_sha256": "59c337651c24155149035c63423020d4a38fa66aecf535fed9eabcb5db9b9c6b",
+   "rendered_sha256": "7783123d00e51576df864c266466ac56fe9987f6b7f162f3a46e903dc74dc67b"
+  },
+  "LibCropD": {
+   "template_sha256": "997f278f5c03fa8733f056a6d6ee8bdcbdf9ab3a53eb3b0e6e364d432fd1a9e6",
+   "rendered_sha256": "a0045cdcfed3d8d1af93add976bab0a43af12919a01568a0055f5cf80dd804c6"
+  },
+  "LibTable": {
+   "template_sha256": "1f541bcbc87ffb928533213d9294590791e0eaade5c1e9cb27f731d1bf425094",
+   "rendered_sha256": "bb9a85e76f4777bfcda0582ec5051bc8a9f484f7b9b17bc6dc741302a434bbe2"
+  },
+  "LibTableGp": {
+   "template_sha256": "f506a64c7cdd32400826e529dbd51184b6980bec0f09d14e44bd7a28be6386a2",
+   "rendered_sha256": "98ff846b73c576e81ee10cc9ec5ef019f97917274385890b3940184f81916253"
+  },
+  "LibTableD": {
+   "template_sha256": "5517435c64841108e83f0498885032dd4ab423dd50f0631d88c6f3e8e8da1a39",
+   "rendered_sha256": "7ec1ef5a39c1086926de6434e49ff0a1e7461e694954e36971650bfc25012060"
+  }
+ }
+}

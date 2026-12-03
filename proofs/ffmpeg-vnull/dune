@@ -1,0 +1,2 @@
+; Maintained sources are explicit inputs to the logical assembly.
+(data_only_dirs theories)

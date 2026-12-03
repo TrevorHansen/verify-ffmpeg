@@ -1,0 +1,74 @@
+{
+  "schema": 4,
+  "proofkit": "../../proof-kit",
+  "binary": "../../harnesses/ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer.plain",
+  "lps": "../../dependencies/linux-process-semantics/c0dd863a0f8f307beca7f2ee5cb4d7686a875779",
+  "build": {
+    "schema": 1,
+    "theories": {
+      "LPS": "LinuxProcessSemantics",
+      "LPS/Common": "LinuxProcessSemantics.Common",
+      "ProofKit": "ProofKit",
+      "Core": "OSSVerify.Core",
+      "Image": "OSSVerify.ffmpeg.ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer",
+      "Support": "OSSVerify.Proofs.ffmpeg.ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer.lib",
+      "Execution": "Exp",
+      "FunctionSites": "FnPc",
+      "Structure": "Skel",
+      "Ownership": "VFinish",
+      "Startup": "StartupScratch",
+      "Segments": "RunSegmentsPrototype",
+      "Allocator": "AllocatorSuffixPrototype",
+      "NativeWorld": "NativeWorld",
+      "Audits": "VnullAudits"
+    },
+    "custom_theories": [
+      "NativeWorld",
+      "Audits"
+    ],
+    "lps_commit": "c0dd863a0f8f307beca7f2ee5cb4d7686a875779",
+    "elf_sha256": "8ef90f78398e2b9ef92705bc228584b00d38f856e734a0f71ff53298b2f88dac",
+    "targets": [
+      "assembly/NativeWorld/Finish/VExactFinal.vo",
+      "assembly/NativeWorld/FnPc/V3Holds.vo",
+      "assembly/NativeWorld/FnPc/FV_v3.vo",
+      "assembly/NativeWorld/Lib/ZAllocatorCore.vo",
+      "assembly/Audits/LoaderCore.vo",
+      "assembly/Audits/RuntimeReadonly.vo",
+      "assembly/Audits/RuntimeCore.vo",
+      "assembly/Audits/RuntimeProviders.vo",
+      "assembly/Audits/Final.vo"
+    ],
+    "metadata_folder": "NativeWorld",
+    "metadata_image": "assembly/NativeWorld/NativeRunImage.vo",
+    "generated_sources": [
+      "assembly/LPS/BridgeDeps.v",
+      "assembly/Image/HexDeps.v"
+    ],
+    "publication": {
+      "name": "vnull",
+      "source_location": "in-progress-proofs/ffmpeg-vnull/"
+    },
+    "theory_stanzas": {
+      "LPS": "(data_only_dirs Examples)\n; The core theory: everything under theories/ except Common/ and Examples/,\n; which are theories of their own (see their dune files).  Common/ is in\n; this same opam package; Examples/ is in one of its own.\n(include_subdirs qualified)\n\n; Make the direct ReadFileString input present before rocq dep scans the\n; theory, as Examples/HexDeps.v does for the ELF snapshot chunks.\n(rule\n (target BridgeDeps.v)\n (deps LinuxProcessSem/Bridge/exit.hex)\n (action (with-stdout-to BridgeDeps.v (echo \"(* Generated dependency anchor. *)\\n\"))))\n\n(rocq.theory\n (name LinuxProcessSemantics)\n ; Compiling an Extraction.v file writes a .ml file as a side effect, so\n ; the build leaves both out.  Compile them by hand to extract the\n ; executable syscall checker (LinuxProcessSem/Checks/Extraction.v) or the\n ; instruction semantics (Riscv/Extraction.v).\n ;\n ; dune ignores a name in this list that matches no module.  If you rename\n ; or move either file, change this list too.\n (modules :standard \\ Riscv.Extraction LinuxProcessSem.Checks.Extraction)\n (theories Stdlib stdpp ReadFile Flocq))\n",
+      "LPS/Common": "; The proof library, installed by the opam package\n; rocq-linux-process-semantics-core, the same package that installs the\n; model: a proof requires this library from the pin that names the model's\n; commit, instead of vendoring a copy of it.\n(include_subdirs qualified)\n\n; Some files of this library use `Notation ident := term`, which Rocq 9.2\n; deprecates.  The root dune file makes that an error; here it stays a\n; warning.\n(env\n (_\n  (rocq\n   (flags :standard -w notation-for-abbreviation))))\n\n(rocq.theory\n (name LinuxProcessSemantics.Common)\n ; Ltac2: CertRefl.v and LiaFast.v are Ltac2 files.\n ; Flocq: LinuxProcessSemantics requires it.\n (theories Stdlib stdpp ReadFile Ltac2 Flocq LinuxProcessSemantics))\n",
+      "Image": "(include_subdirs qualified)\n(rocq.theory (name OSSVerify.ffmpeg.ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer) (flags :standard -w -all) (rocqdep_flags :standard -w -module-not-found) (theories Stdlib stdpp ReadFile Flocq LinuxProcessSemantics LinuxProcessSemantics.Common Ltac2 OSSVerify.Core))\n\n(rule (target HexDeps.v) (deps images/Asan_seg_000.hex images/AsanUbsan_seg_000.hex images/Asan_seg_001.hex images/Asan_seg_002.hex images/AsanUbsan_seg_001.hex images/AsanUbsan_seg_002.hex images/Asan_seg_003.hex images/AsanUbsan_seg_003.hex images/Plain_seg_000.hex images/Plain_seg_001.hex images/Plain_seg_002.hex images/Plain_seg_003.hex images/Ubsan_seg_000.hex images/Ubsan_seg_001.hex images/Ubsan_seg_002.hex images/Ubsan_seg_003.hex) (action (with-stdout-to HexDeps.v (echo \"(* Image dependency anchor. *)\"))))\n",
+      "ProofKit": "(include_subdirs qualified)\n(rocq.theory (name ProofKit) (flags :standard -w -all) (theories Stdlib stdpp Flocq LinuxProcessSemantics LinuxProcessSemantics.Common Ltac2))\n",
+      "Core": "(include_subdirs qualified)\n(rocq.theory (name OSSVerify.Core) (flags :standard -w -all) (rocqdep_flags :standard -w -module-not-found) (theories Stdlib stdpp ReadFile Flocq LinuxProcessSemantics LinuxProcessSemantics.Common Ltac2 ProofKit ))\n",
+      "Support": "(include_subdirs qualified)\n(rocq.theory (name OSSVerify.Proofs.ffmpeg.ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer.lib) (flags :standard -w -all) (rocqdep_flags :standard -w -module-not-found) (theories Stdlib stdpp ReadFile Flocq LinuxProcessSemantics LinuxProcessSemantics.Common Ltac2 ProofKit OSSVerify.Core OSSVerify.ffmpeg.ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer))\n",
+      "Execution": "(include_subdirs qualified)\n(rocq.theory (name Exp) (flags :standard -w -all) (rocqdep_flags :standard -w -module-not-found) (theories Stdlib stdpp ReadFile Flocq LinuxProcessSemantics LinuxProcessSemantics.Common Ltac2 ProofKit OSSVerify.Core OSSVerify.ffmpeg.ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer OSSVerify.Proofs.ffmpeg.ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer.lib))\n",
+      "FunctionSites": "(include_subdirs qualified)\n(rocq.theory (name FnPc) (flags :standard -w -all) (rocqdep_flags :standard -w -module-not-found) (theories Stdlib stdpp ReadFile Flocq LinuxProcessSemantics LinuxProcessSemantics.Common Ltac2 ProofKit OSSVerify.Core OSSVerify.ffmpeg.ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer OSSVerify.Proofs.ffmpeg.ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer.lib Exp Skel))\n",
+      "Structure": "(include_subdirs qualified)\n(rocq.theory (name Skel) (flags :standard -w -all) (rocqdep_flags :standard -w -module-not-found) (theories Stdlib stdpp ReadFile Flocq LinuxProcessSemantics LinuxProcessSemantics.Common Ltac2 ProofKit OSSVerify.Core OSSVerify.ffmpeg.ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer OSSVerify.Proofs.ffmpeg.ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer.lib Exp))\n",
+      "Ownership": "(include_subdirs qualified)\n(rocq.theory (name VFinish) (flags :standard -w -all) (rocqdep_flags :standard -w -module-not-found) (theories Stdlib stdpp ReadFile Flocq LinuxProcessSemantics LinuxProcessSemantics.Common Ltac2 ProofKit OSSVerify.Core OSSVerify.ffmpeg.ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer OSSVerify.Proofs.ffmpeg.ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer.lib Exp Skel FnPc))\n",
+      "Startup": "(include_subdirs qualified)\n(rocq.theory (name StartupScratch) (flags :standard -w -all) (theories Stdlib stdpp Flocq LinuxProcessSemantics LinuxProcessSemantics.Common Ltac2 ProofKit OSSVerify.Core OSSVerify.ffmpeg.ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer OSSVerify.Proofs.ffmpeg.ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer.lib))\n",
+      "Segments": "(include_subdirs qualified)\n(rocq.theory (name RunSegmentsPrototype) (flags :standard -w -all) (theories Stdlib stdpp Flocq LinuxProcessSemantics LinuxProcessSemantics.Common Ltac2 ProofKit OSSVerify.Core OSSVerify.ffmpeg.ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer OSSVerify.Proofs.ffmpeg.ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer.lib StartupScratch))\n",
+      "Allocator": "(include_subdirs qualified)\n(rocq.theory (name AllocatorSuffixPrototype) (flags :standard -w -all) (theories Stdlib stdpp Flocq LinuxProcessSemantics LinuxProcessSemantics.Common Ltac2 ProofKit OSSVerify.Core OSSVerify.ffmpeg.ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer OSSVerify.Proofs.ffmpeg.ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer.lib StartupScratch RunSegmentsPrototype))\n"
+    }
+  },
+  "boundaries": {
+    "scope": "Source ownership separated; no new import cuts claimed. Existing nominal runtime dependencies remain explicit.",
+    "required_modules": [],
+    "checks": []
+  },
+  "tools": "../../tools/proof-kit"
+}

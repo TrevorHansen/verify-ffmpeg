@@ -1,0 +1,115 @@
+{
+  "core": {
+    "module": "LoaderCore",
+    "namespace": "ZERO12VAudits",
+    "terms": [
+      "ZERO12V_LOADER_ALLOCATOR_API",
+      "ZERO12V_LOADER_ALLOCATOR_EXTRA"
+    ],
+    "allowed_assumptions": [
+      "Classical_Prop.classic",
+      "FunctionalExtensionality.functional_extensionality_dep",
+      "PrimArray.array",
+      "PrimInt63.eqb",
+      "PrimInt63.int",
+      "PrimInt63.land",
+      "PrimInt63.leb",
+      "PrimInt63.lor",
+      "PrimInt63.lsl",
+      "PrimInt63.lsr",
+      "PrimInt63.ltb",
+      "PrimInt63.sub",
+      "PrimString.compare",
+      "PrimString.get",
+      "PrimString.length",
+      "PrimString.string"
+    ],
+    "typed_source_sha256": "58aa903dc3eeab36fd1a7d3232f5f131731dc68eb5e988ce9b47a301d89b9070",
+    "additional_roots": []
+  },
+  "readonly": {
+    "module": "RuntimeReadonly",
+    "namespace": "ZERO12VAudits",
+    "terms": [
+      "ZERO12V_RUNTIME_LOADER_KERNEL_FREE",
+      "ZERO12V_RUNTIME_READONLY_CHECK",
+      "ZERO12V_RUNTIME_OFFICIAL_OBLIGATION"
+    ],
+    "allowed_assumptions": [
+      "PrimArray.array",
+      "PrimInt63.eqb",
+      "PrimInt63.int",
+      "PrimInt63.land",
+      "PrimInt63.leb",
+      "PrimInt63.lor",
+      "PrimInt63.lsl",
+      "PrimInt63.lsr",
+      "PrimInt63.ltb",
+      "PrimInt63.sub",
+      "PrimString.compare",
+      "PrimString.get",
+      "PrimString.length",
+      "PrimString.string"
+    ],
+    "typed_source_sha256": "a1da1f5dd77f25ea5ffdb25e7d4cc3dba39d678319f02c9ef427456e32522f31",
+    "additional_roots": []
+  },
+  "runtime-core": {
+    "module": "RuntimeCore",
+    "namespace": "ZERO12VAudits",
+    "terms": [
+      "ZERO12V_RUNTIME_ALLOCATOR_API",
+      "ZERO12V_RUNTIME_ALLOCATOR_EXTRA"
+    ],
+    "allowed_assumptions": [
+      "Classical_Prop.classic",
+      "FunctionalExtensionality.functional_extensionality_dep",
+      "PrimArray.array",
+      "PrimInt63.eqb",
+      "PrimInt63.int",
+      "PrimInt63.land",
+      "PrimInt63.leb",
+      "PrimInt63.lor",
+      "PrimInt63.lsl",
+      "PrimInt63.lsr",
+      "PrimInt63.ltb",
+      "PrimInt63.sub",
+      "PrimString.compare",
+      "PrimString.get",
+      "PrimString.length",
+      "PrimString.string"
+    ],
+    "typed_source_sha256": "08b61cb2bb6f8f0eaf7216b48ce130289c0c60c875c6b1ffcff83e91775371ea",
+    "additional_roots": []
+  },
+  "top": {
+    "module": "Top",
+    "namespace": "ZERO12VAudits",
+    "terms": [
+      "ZERO12V_TOP",
+      "ZERO12V_DECODE_CLOSED",
+      "ZERO12V_RULES_CLOSED",
+      "ZERO12V_TOP_CONCRETE"
+    ],
+    "allowed_assumptions": [
+      "Classical_Prop.classic",
+      "FunctionalExtensionality.functional_extensionality_dep",
+      "PrimArray.array",
+      "PrimInt63.eqb",
+      "PrimInt63.int",
+      "PrimInt63.land",
+      "PrimInt63.leb",
+      "PrimInt63.lor",
+      "PrimInt63.lsl",
+      "PrimInt63.lsr",
+      "PrimInt63.ltb",
+      "PrimInt63.sub",
+      "PrimString.compare",
+      "PrimString.get",
+      "PrimString.length",
+      "PrimString.string"
+    ],
+    "typed_source_sha256": "2db3e13e1900bb8b84694271880919d4dd1fa365221c35ab322b7cda275a96ca",
+    "additional_roots": []
+  }
+}

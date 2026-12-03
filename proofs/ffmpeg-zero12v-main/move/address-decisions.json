@@ -1,0 +1,841 @@
+{
+ "schema": 2,
+ "donor_sha256": "8def2f5f43753c24c3bc1f30f5cdddd1482502fc887ac67462f9d67a704d0277",
+ "target_sha256": "c7953f183aec5bd1aaa5c3813a7f35cd2bc6d4cb6eaa69f9a4231b7d18ab1443",
+ "groups": [
+  {
+   "group_key": [
+    "zero12v-pipe1",
+    "fuel-or-printing"
+   ],
+   "justification": "Evaluation fuel / printing width (Set Printing Width 100000; runY / runD 400000; au_state 1000000): step counts, not addresses.",
+   "occurrence_count": 4,
+   "occurrences_sha256": "2461232ecbffabf9d9c0fd486a86881822ab3539633887c6ace2eaf86e0fd87f",
+   "chosen_readings": [
+    {
+     "kind": "constant"
+    }
+   ],
+   "members": [
+    {
+     "file": "theories/Harness/NativeExecution/Big2Loop.v",
+     "line": 56,
+     "column": 20,
+     "literal": "100000",
+     "source_sha256": "ba7e8796d482c84bd2dbec9c602dfdb6bda4618d06a009ce45c083d41118bd94",
+     "reading": {
+      "kind": "constant"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/Big2Loop.v",
+     "line": 134,
+     "column": 30,
+     "literal": "400000",
+     "source_sha256": "ba7e8796d482c84bd2dbec9c602dfdb6bda4618d06a009ce45c083d41118bd94",
+     "reading": {
+      "kind": "constant"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/DrvSHead.v",
+     "line": 86,
+     "column": 27,
+     "literal": "400000",
+     "source_sha256": "5faeb7658a6381cece8dff4e9f72e381f78e75bc700470eb4ec4abd3bab3fc66",
+     "reading": {
+      "kind": "constant"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/VLDefs.v",
+     "line": 367,
+     "column": 23,
+     "literal": "1000000",
+     "source_sha256": "fd55306219288d76de91a0f5f3d0ceb3442ca87202f9e13e7d94e56185a8df82",
+     "reading": {
+      "kind": "constant"
+     }
+    }
+   ]
+  },
+  {
+   "group_key": [
+    "zero12v-pipe1",
+    "symbol"
+   ],
+   "justification": "A symbol address (LLVMFuzzerTestOneInput, memset, __stack_chk_guard, codec_list, cpu_flags, cpu_count, av_log_level, c, av_cpu_count.printed, reset_cpu_flags.default_cpu_flags): symbol reading.",
+   "occurrence_count": 16,
+   "occurrences_sha256": "72d86e6ce76c17fc0273e9bbcd4f099b6398151b5578f2a0ba2056862e034e9c",
+   "chosen_readings": [
+    {
+     "kind": "symbol",
+     "offset": "0x0",
+     "symbol": "LLVMFuzzerTestOneInput"
+    },
+    {
+     "kind": "symbol",
+     "offset": "0x0",
+     "symbol": "__stack_chk_guard"
+    },
+    {
+     "kind": "symbol",
+     "offset": "0x0",
+     "symbol": "av_cpu_count.printed"
+    },
+    {
+     "kind": "symbol",
+     "offset": "0x0",
+     "symbol": "av_log_level"
+    },
+    {
+     "kind": "symbol",
+     "offset": "0x0",
+     "symbol": "c"
+    },
+    {
+     "kind": "symbol",
+     "offset": "0x0",
+     "symbol": "codec_list"
+    },
+    {
+     "kind": "symbol",
+     "offset": "0x0",
+     "symbol": "cpu_count"
+    },
+    {
+     "kind": "symbol",
+     "offset": "0x0",
+     "symbol": "cpu_flags"
+    },
+    {
+     "kind": "symbol",
+     "offset": "0x0",
+     "symbol": "memset"
+    },
+    {
+     "kind": "symbol",
+     "offset": "0x0",
+     "symbol": "reset_cpu_flags.default_cpu_flags"
+    }
+   ],
+   "members": [
+    {
+     "file": "theories/Harness/NativeExecution/BigV.v",
+     "line": 16,
+     "column": 67,
+     "literal": "0x7e510",
+     "source_sha256": "46305b272ea1cf403ab6945cd9de1c73d44caa6c2ebf814a6a7c16c6652495d6",
+     "reading": {
+      "kind": "symbol",
+      "symbol": "LLVMFuzzerTestOneInput",
+      "offset": "0x0"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/BigV.v",
+     "line": 20,
+     "column": 65,
+     "literal": "0x7e510",
+     "source_sha256": "46305b272ea1cf403ab6945cd9de1c73d44caa6c2ebf814a6a7c16c6652495d6",
+     "reading": {
+      "kind": "symbol",
+      "symbol": "LLVMFuzzerTestOneInput",
+      "offset": "0x0"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/BigV.v",
+     "line": 20,
+     "column": 106,
+     "literal": "0x7e510",
+     "source_sha256": "46305b272ea1cf403ab6945cd9de1c73d44caa6c2ebf814a6a7c16c6652495d6",
+     "reading": {
+      "kind": "symbol",
+      "symbol": "LLVMFuzzerTestOneInput",
+      "offset": "0x0"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/PLDefs.v",
+     "line": 48,
+     "column": 26,
+     "literal": "0x7e510",
+     "source_sha256": "798d0163112c22ec2392b9a6a09335815272fa600cb4c542b61d94e7de44acd6",
+     "reading": {
+      "kind": "symbol",
+      "symbol": "LLVMFuzzerTestOneInput",
+      "offset": "0x0"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/PLDefs.v",
+     "line": 53,
+     "column": 29,
+     "literal": "0x1cdd64",
+     "source_sha256": "798d0163112c22ec2392b9a6a09335815272fa600cb4c542b61d94e7de44acd6",
+     "reading": {
+      "kind": "symbol",
+      "symbol": "memset",
+      "offset": "0x0"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/PLDefs.v",
+     "line": 66,
+     "column": 17,
+     "literal": "0x1f94c0",
+     "source_sha256": "798d0163112c22ec2392b9a6a09335815272fa600cb4c542b61d94e7de44acd6",
+     "reading": {
+      "kind": "symbol",
+      "symbol": "reset_cpu_flags.default_cpu_flags",
+      "offset": "0x0"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/PLDefs.v",
+     "line": 66,
+     "column": 35,
+     "literal": "0x1f94c0",
+     "source_sha256": "798d0163112c22ec2392b9a6a09335815272fa600cb4c542b61d94e7de44acd6",
+     "reading": {
+      "kind": "symbol",
+      "symbol": "reset_cpu_flags.default_cpu_flags",
+      "offset": "0x0"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/PLDefs.v",
+     "line": 66,
+     "column": 74,
+     "literal": "0x1f94c4",
+     "source_sha256": "798d0163112c22ec2392b9a6a09335815272fa600cb4c542b61d94e7de44acd6",
+     "reading": {
+      "kind": "symbol",
+      "symbol": "cpu_flags",
+      "offset": "0x0"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/PLDefs.v",
+     "line": 67,
+     "column": 12,
+     "literal": "0x1f94c8",
+     "source_sha256": "798d0163112c22ec2392b9a6a09335815272fa600cb4c542b61d94e7de44acd6",
+     "reading": {
+      "kind": "symbol",
+      "symbol": "cpu_count",
+      "offset": "0x0"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/PLDefs.v",
+     "line": 67,
+     "column": 21,
+     "literal": "0x1f94e0",
+     "source_sha256": "798d0163112c22ec2392b9a6a09335815272fa600cb4c542b61d94e7de44acd6",
+     "reading": {
+      "kind": "symbol",
+      "symbol": "av_log_level",
+      "offset": "0x0"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/PLDefs.v",
+     "line": 67,
+     "column": 39,
+     "literal": "0x1f94e0",
+     "source_sha256": "798d0163112c22ec2392b9a6a09335815272fa600cb4c542b61d94e7de44acd6",
+     "reading": {
+      "kind": "symbol",
+      "symbol": "av_log_level",
+      "offset": "0x0"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/PLDefs.v",
+     "line": 67,
+     "column": 77,
+     "literal": "0x209cb0",
+     "source_sha256": "798d0163112c22ec2392b9a6a09335815272fa600cb4c542b61d94e7de44acd6",
+     "reading": {
+      "kind": "symbol",
+      "symbol": "c",
+      "offset": "0x0"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/PLDefs.v",
+     "line": 68,
+     "column": 14,
+     "literal": "0x209cb0",
+     "source_sha256": "798d0163112c22ec2392b9a6a09335815272fa600cb4c542b61d94e7de44acd6",
+     "reading": {
+      "kind": "symbol",
+      "symbol": "c",
+      "offset": "0x0"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/PLDefs.v",
+     "line": 68,
+     "column": 41,
+     "literal": "0x209cc8",
+     "source_sha256": "798d0163112c22ec2392b9a6a09335815272fa600cb4c542b61d94e7de44acd6",
+     "reading": {
+      "kind": "symbol",
+      "symbol": "av_cpu_count.printed",
+      "offset": "0x0"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/PLDefs.v",
+     "line": 68,
+     "column": 50,
+     "literal": "0x20a910",
+     "source_sha256": "798d0163112c22ec2392b9a6a09335815272fa600cb4c542b61d94e7de44acd6",
+     "reading": {
+      "kind": "symbol",
+      "symbol": "codec_list",
+      "offset": "0x0"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/VLInv.v",
+     "line": 44,
+     "column": 23,
+     "literal": "0x2389d0",
+     "source_sha256": "9bc58f9928dba433a793cb3295d6a9f47c6d252900b6b3905d1d997d37af7a03",
+     "reading": {
+      "kind": "symbol",
+      "symbol": "__stack_chk_guard",
+      "offset": "0x0"
+     }
+    }
+   ]
+  },
+  {
+   "group_key": [
+    "zero12v-pipe1",
+    "segment-page-bound"
+   ],
+   "justification": "Page-rounded LOAD-segment boundaries (0x1d5000, 0x1f9000, 0x23a000); ZERO12V twin readelf -lW gives the same page bounds; the bound reading recomputes them on the target.",
+   "occurrence_count": 11,
+   "occurrences_sha256": "b13abd692d5fe350168ce8d55696580f2263917bc0059329a5a87c877843b5a4",
+   "chosen_readings": [
+    {
+     "kind": "bound",
+     "literal": "0x1d5000"
+    },
+    {
+     "kind": "bound",
+     "literal": "0x1f9000"
+    },
+    {
+     "kind": "bound",
+     "literal": "0x23a000"
+    }
+   ],
+   "members": [
+    {
+     "file": "theories/Harness/NativeExecution/DrvPEnt.v",
+     "line": 79,
+     "column": 44,
+     "literal": "0x1d5000",
+     "source_sha256": "54611038c4408bb7f7740818e34e5a2a3475f98f458ec913b6f6b536cee7c353",
+     "reading": {
+      "kind": "bound",
+      "literal": "0x1d5000"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/DrvPEnt.v",
+     "line": 79,
+     "column": 54,
+     "literal": "0x1f9000",
+     "source_sha256": "54611038c4408bb7f7740818e34e5a2a3475f98f458ec913b6f6b536cee7c353",
+     "reading": {
+      "kind": "bound",
+      "literal": "0x1f9000"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/DrvPEnt.v",
+     "line": 81,
+     "column": 31,
+     "literal": "0x1d5000",
+     "source_sha256": "54611038c4408bb7f7740818e34e5a2a3475f98f458ec913b6f6b536cee7c353",
+     "reading": {
+      "kind": "bound",
+      "literal": "0x1d5000"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/DrvPEnt.v",
+     "line": 81,
+     "column": 55,
+     "literal": "0x1f9000",
+     "source_sha256": "54611038c4408bb7f7740818e34e5a2a3475f98f458ec913b6f6b536cee7c353",
+     "reading": {
+      "kind": "bound",
+      "literal": "0x1f9000"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/DrvPEnt.v",
+     "line": 81,
+     "column": 75,
+     "literal": "0x1d5000",
+     "source_sha256": "54611038c4408bb7f7740818e34e5a2a3475f98f458ec913b6f6b536cee7c353",
+     "reading": {
+      "kind": "bound",
+      "literal": "0x1d5000"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/DrvPEnt.v",
+     "line": 81,
+     "column": 84,
+     "literal": "0x1f9000",
+     "source_sha256": "54611038c4408bb7f7740818e34e5a2a3475f98f458ec913b6f6b536cee7c353",
+     "reading": {
+      "kind": "bound",
+      "literal": "0x1f9000"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/PLDefs.v",
+     "line": 61,
+     "column": 24,
+     "literal": "0x1f9000",
+     "source_sha256": "798d0163112c22ec2392b9a6a09335815272fa600cb4c542b61d94e7de44acd6",
+     "reading": {
+      "kind": "bound",
+      "literal": "0x1f9000"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/PLDefs.v",
+     "line": 62,
+     "column": 24,
+     "literal": "0x23a000",
+     "source_sha256": "798d0163112c22ec2392b9a6a09335815272fa600cb4c542b61d94e7de44acd6",
+     "reading": {
+      "kind": "bound",
+      "literal": "0x23a000"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/VnEnt.v",
+     "line": 22,
+     "column": 40,
+     "literal": "0x1d5000",
+     "source_sha256": "ecb0ad4bf0789b11819702c707aba29711d8a3b97bbd8b85743bfdc61c73d80a",
+     "reading": {
+      "kind": "bound",
+      "literal": "0x1d5000"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/VnEnt.v",
+     "line": 22,
+     "column": 72,
+     "literal": "0x1f9000",
+     "source_sha256": "ecb0ad4bf0789b11819702c707aba29711d8a3b97bbd8b85743bfdc61c73d80a",
+     "reading": {
+      "kind": "bound",
+      "literal": "0x1f9000"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/VnEnt.v",
+     "line": 23,
+     "column": 62,
+     "literal": "0x1f9000",
+     "source_sha256": "ecb0ad4bf0789b11819702c707aba29711d8a3b97bbd8b85743bfdc61c73d80a",
+     "reading": {
+      "kind": "bound",
+      "literal": "0x1f9000"
+     }
+    }
+   ]
+  },
+  {
+   "group_key": [
+    "zero12v-pipe1",
+    "harness-pc"
+   ],
+   "justification": "Code addresses inside the harness (packet loop, FUZZ-TAG scan, skip, back edge, scan exits): rebound through the pc reading (the address sheet maps each instruction of the identical harness code).",
+   "occurrence_count": 16,
+   "occurrences_sha256": "afa962d42324d8b4acda46942ff65f03ae756dfe80526eb10c8e64a493004034",
+   "chosen_readings": [
+    {
+     "kind": "pc",
+     "offset": "0x1088",
+     "symbol": "LLVMFuzzerTestOneInput"
+    },
+    {
+     "kind": "pc",
+     "offset": "0x10c8",
+     "symbol": "LLVMFuzzerTestOneInput"
+    },
+    {
+     "kind": "pc",
+     "offset": "0xc8c",
+     "symbol": "LLVMFuzzerTestOneInput"
+    },
+    {
+     "kind": "pc",
+     "offset": "0xc9c",
+     "symbol": "LLVMFuzzerTestOneInput"
+    },
+    {
+     "kind": "pc",
+     "offset": "0xd10",
+     "symbol": "LLVMFuzzerTestOneInput"
+    },
+    {
+     "kind": "pc",
+     "offset": "0xd1c",
+     "symbol": "LLVMFuzzerTestOneInput"
+    }
+   ],
+   "members": [
+    {
+     "file": "theories/Harness/NativeExecution/DrvPG.v",
+     "line": 99,
+     "column": 48,
+     "literal": "0x7f22c",
+     "source_sha256": "d0612f5009462742a86f520c7121eeb5bb6b2c4399b5561b352a2e26da9d54a8",
+     "reading": {
+      "kind": "pc",
+      "symbol": "LLVMFuzzerTestOneInput",
+      "offset": "0xd1c"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/DrvPG.v",
+     "line": 99,
+     "column": 57,
+     "literal": "0x7f220",
+     "source_sha256": "d0612f5009462742a86f520c7121eeb5bb6b2c4399b5561b352a2e26da9d54a8",
+     "reading": {
+      "kind": "pc",
+      "symbol": "LLVMFuzzerTestOneInput",
+      "offset": "0xd10"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/DrvSHead.v",
+     "line": 54,
+     "column": 27,
+     "literal": "0x7f19c",
+     "source_sha256": "5faeb7658a6381cece8dff4e9f72e381f78e75bc700470eb4ec4abd3bab3fc66",
+     "reading": {
+      "kind": "pc",
+      "symbol": "LLVMFuzzerTestOneInput",
+      "offset": "0xc8c"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/DrvST.v",
+     "line": 83,
+     "column": 27,
+     "literal": "0x7f1ac",
+     "source_sha256": "48d9ac1bba92df801138b74d1d28ee1c6c993cad9d9b6cc6c4d6a9b24f58e823",
+     "reading": {
+      "kind": "pc",
+      "symbol": "LLVMFuzzerTestOneInput",
+      "offset": "0xc9c"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/DrvST.v",
+     "line": 94,
+     "column": 45,
+     "literal": "0x7f22c",
+     "source_sha256": "48d9ac1bba92df801138b74d1d28ee1c6c993cad9d9b6cc6c4d6a9b24f58e823",
+     "reading": {
+      "kind": "pc",
+      "symbol": "LLVMFuzzerTestOneInput",
+      "offset": "0xd1c"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/DrvST.v",
+     "line": 94,
+     "column": 54,
+     "literal": "0x7f220",
+     "source_sha256": "48d9ac1bba92df801138b74d1d28ee1c6c993cad9d9b6cc6c4d6a9b24f58e823",
+     "reading": {
+      "kind": "pc",
+      "symbol": "LLVMFuzzerTestOneInput",
+      "offset": "0xd10"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/PLDefs.v",
+     "line": 49,
+     "column": 27,
+     "literal": "0x7f19c",
+     "source_sha256": "798d0163112c22ec2392b9a6a09335815272fa600cb4c542b61d94e7de44acd6",
+     "reading": {
+      "kind": "pc",
+      "symbol": "LLVMFuzzerTestOneInput",
+      "offset": "0xc8c"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/PLDefs.v",
+     "line": 50,
+     "column": 27,
+     "literal": "0x7f5d8",
+     "source_sha256": "798d0163112c22ec2392b9a6a09335815272fa600cb4c542b61d94e7de44acd6",
+     "reading": {
+      "kind": "pc",
+      "symbol": "LLVMFuzzerTestOneInput",
+      "offset": "0x10c8"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/PLDefs.v",
+     "line": 51,
+     "column": 27,
+     "literal": "0x7f598",
+     "source_sha256": "798d0163112c22ec2392b9a6a09335815272fa600cb4c542b61d94e7de44acd6",
+     "reading": {
+      "kind": "pc",
+      "symbol": "LLVMFuzzerTestOneInput",
+      "offset": "0x1088"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/VLDefs.v",
+     "line": 90,
+     "column": 27,
+     "literal": "0x7f19c",
+     "source_sha256": "fd55306219288d76de91a0f5f3d0ceb3442ca87202f9e13e7d94e56185a8df82",
+     "reading": {
+      "kind": "pc",
+      "symbol": "LLVMFuzzerTestOneInput",
+      "offset": "0xc8c"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/VLDefs.v",
+     "line": 91,
+     "column": 27,
+     "literal": "0x7f1ac",
+     "source_sha256": "fd55306219288d76de91a0f5f3d0ceb3442ca87202f9e13e7d94e56185a8df82",
+     "reading": {
+      "kind": "pc",
+      "symbol": "LLVMFuzzerTestOneInput",
+      "offset": "0xc9c"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/VLDefs.v",
+     "line": 92,
+     "column": 27,
+     "literal": "0x7f5d8",
+     "source_sha256": "fd55306219288d76de91a0f5f3d0ceb3442ca87202f9e13e7d94e56185a8df82",
+     "reading": {
+      "kind": "pc",
+      "symbol": "LLVMFuzzerTestOneInput",
+      "offset": "0x10c8"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/VLDefs.v",
+     "line": 155,
+     "column": 45,
+     "literal": "0x7f22c",
+     "source_sha256": "fd55306219288d76de91a0f5f3d0ceb3442ca87202f9e13e7d94e56185a8df82",
+     "reading": {
+      "kind": "pc",
+      "symbol": "LLVMFuzzerTestOneInput",
+      "offset": "0xd1c"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/VLDefs.v",
+     "line": 155,
+     "column": 54,
+     "literal": "0x7f220",
+     "source_sha256": "fd55306219288d76de91a0f5f3d0ceb3442ca87202f9e13e7d94e56185a8df82",
+     "reading": {
+      "kind": "pc",
+      "symbol": "LLVMFuzzerTestOneInput",
+      "offset": "0xd10"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/VLDefs.v",
+     "line": 262,
+     "column": 16,
+     "literal": "0x7f22c",
+     "source_sha256": "fd55306219288d76de91a0f5f3d0ceb3442ca87202f9e13e7d94e56185a8df82",
+     "reading": {
+      "kind": "pc",
+      "symbol": "LLVMFuzzerTestOneInput",
+      "offset": "0xd1c"
+     }
+    },
+    {
+     "file": "theories/Harness/NativeExecution/VLDefs.v",
+     "line": 266,
+     "column": 16,
+     "literal": "0x7f220",
+     "source_sha256": "fd55306219288d76de91a0f5f3d0ceb3442ca87202f9e13e7d94e56185a8df82",
+     "reading": {
+      "kind": "pc",
+      "symbol": "LLVMFuzzerTestOneInput",
+      "offset": "0xd10"
+     }
+    }
+   ]
+  },
+  {
+   "group_key": [
+    "zero12v-pipe1",
+    "data-end"
+   ],
+   "justification": "av_log_level + 4 (start of the image range after the 4-byte av_log_level cell): data reading.",
+   "occurrence_count": 1,
+   "occurrences_sha256": "a2c5bbf5bcb1ab61521171278918c4d960e9cc1e8d139fa9aca2a9d0596fb5bb",
+   "chosen_readings": [
+    {
+     "kind": "data",
+     "literal": "0x1f94e4"
+    }
+   ],
+   "members": [
+    {
+     "file": "theories/Harness/NativeExecution/PLDefs.v",
+     "line": 67,
+     "column": 68,
+     "literal": "0x1f94e4",
+     "source_sha256": "798d0163112c22ec2392b9a6a09335815272fa600cb4c542b61d94e7de44acd6",
+     "reading": {
+      "kind": "data",
+      "literal": "0x1f94e4"
+     }
+    }
+   ]
+  },
+  {
+   "group_key": [
+    "zero12v-pipe1",
+    "object-offset"
+   ],
+   "justification": "codec_list + 8 (the cell after the decoder pointer): object-offset reading.",
+   "occurrence_count": 1,
+   "occurrences_sha256": "a58b86dbdcb11e71e3743e884bc7fb0b663e7e86743d7d7159d050cfb926a636",
+   "chosen_readings": [
+    {
+     "kind": "object-offset",
+     "offset": "0x8",
+     "symbol": "codec_list"
+    }
+   ],
+   "members": [
+    {
+     "file": "theories/Harness/NativeExecution/PLDefs.v",
+     "line": 68,
+     "column": 66,
+     "literal": "0x20a918",
+     "source_sha256": "798d0163112c22ec2392b9a6a09335815272fa600cb4c542b61d94e7de44acd6",
+     "reading": {
+      "kind": "object-offset",
+      "symbol": "codec_list",
+      "offset": "0x8"
+     }
+    }
+   ]
+  },
+  {
+   "group_key": [
+    "zero12v-pipe1",
+    "atom-lower-bound"
+   ],
+   "justification": "mkAF 65536 (2^47): the lower bound 2^16 of a symbolic address atom (a fact interval), a scalar shared by every root, not an image address.",
+   "occurrence_count": 1,
+   "occurrences_sha256": "3ee10f8662ab4139db520b0659237a290e300e46ded9f970f271aef8c59faa9a",
+   "chosen_readings": [
+    {
+     "kind": "constant"
+    }
+   ],
+   "members": [
+    {
+     "file": "theories/Harness/NativeExecution/PLDefs.v",
+     "line": 71,
+     "column": 104,
+     "literal": "65536",
+     "source_sha256": "798d0163112c22ec2392b9a6a09335815272fa600cb4c542b61d94e7de44acd6",
+     "reading": {
+      "kind": "constant"
+     }
+    }
+   ]
+  },
+  {
+   "group_key": [
+    "zero12v-pipe1",
+    "got-cell"
+   ],
+   "justification": "The RELRO range split around one GOT cell (0x1f8468 / 0x1f8470 in the donor): the got reading rebinds the cell to the target GOT.",
+   "occurrence_count": 1,
+   "occurrences_sha256": "4375a35e30e2ae33c4d3e6a314d5001e1810697155de543757f7d972d7d889ab",
+   "chosen_readings": [
+    {
+     "kind": "got",
+     "slot": "0x1f8468"
+    }
+   ],
+   "members": [
+    {
+     "file": "theories/Harness/NativeExecution/VnEnt.v",
+     "line": 22,
+     "column": 50,
+     "literal": "0x1f8468",
+     "source_sha256": "ecb0ad4bf0789b11819702c707aba29711d8a3b97bbd8b85743bfdc61c73d80a",
+     "reading": {
+      "kind": "got",
+      "slot": "0x1f8468"
+     }
+    }
+   ]
+  },
+  {
+   "group_key": [
+    "zero12v-pipe1",
+    "got-cell-end"
+   ],
+   "justification": "The end of that GOT cell (donor 0x1f8470 = 0x1f8468 + 8), computed by the auipc/addi pair at donor 0x1bd2e0 / 0x1bd2e8: effective reading (the same instruction pair of the target recomputes it); checked after the add: new end = new cell + 8.",
+   "occurrence_count": 1,
+   "occurrences_sha256": "c8651d6aad35d7948a2f1c666ce0567f33b3a1489894489d2750d18ad0e0a00d",
+   "chosen_readings": [
+    {
+     "auipc": "0x1bd2e0",
+     "kind": "effective",
+     "pc": "0x1bd2e8"
+    }
+   ],
+   "members": [
+    {
+     "file": "theories/Harness/NativeExecution/VnEnt.v",
+     "line": 22,
+     "column": 62,
+     "literal": "0x1f8470",
+     "source_sha256": "ecb0ad4bf0789b11819702c707aba29711d8a3b97bbd8b85743bfdc61c73d80a",
+     "reading": {
+      "kind": "effective",
+      "pc": "0x1bd2e8",
+      "auipc": "0x1bd2e0"
+     }
+    }
+   ]
+  }
+ ]
+}

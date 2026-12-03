@@ -1,0 +1,146 @@
+{
+  "core": {
+    "module": "LoaderCore",
+    "namespace": "VnullAudits",
+    "terms": [
+      "VNULL_LOADER_ALLOCATOR_API",
+      "VNULL_LOADER_ALLOCATOR_EXTRA"
+    ],
+    "allowed_assumptions": [
+      "Classical_Prop.classic",
+      "FunctionalExtensionality.functional_extensionality_dep",
+      "PrimArray.array",
+      "PrimInt63.eqb",
+      "PrimInt63.int",
+      "PrimInt63.land",
+      "PrimInt63.leb",
+      "PrimInt63.lor",
+      "PrimInt63.lsl",
+      "PrimInt63.lsr",
+      "PrimInt63.ltb",
+      "PrimInt63.sub",
+      "PrimString.compare",
+      "PrimString.get",
+      "PrimString.length",
+      "PrimString.string"
+    ],
+    "typed_source_sha256": "09696db1c5619e7c266a345163047ba031950414c7a5bbfa4cdb2225807fa798",
+    "additional_roots": []
+  },
+  "readonly": {
+    "module": "RuntimeReadonly",
+    "namespace": "VnullAudits",
+    "terms": [
+      "VNULL_RUNTIME_LOADER_KERNEL_FREE",
+      "VNULL_RUNTIME_READONLY_CHECK",
+      "VNULL_RUNTIME_OFFICIAL_OBLIGATION"
+    ],
+    "allowed_assumptions": [
+      "PrimArray.array",
+      "PrimInt63.eqb",
+      "PrimInt63.int",
+      "PrimInt63.land",
+      "PrimInt63.leb",
+      "PrimInt63.lor",
+      "PrimInt63.lsl",
+      "PrimInt63.lsr",
+      "PrimInt63.ltb",
+      "PrimInt63.sub",
+      "PrimString.compare",
+      "PrimString.get",
+      "PrimString.length",
+      "PrimString.string"
+    ],
+    "typed_source_sha256": "2bcb3b7e76972c0aafa9205b4bf4e6450dd2b5bf0ce79d00f753c6aa5f9bd582",
+    "additional_roots": []
+  },
+  "runtime-core": {
+    "module": "RuntimeCore",
+    "namespace": "VnullAudits",
+    "terms": [
+      "VNULL_RUNTIME_ALLOCATOR_API",
+      "VNULL_RUNTIME_ALLOCATOR_EXTRA"
+    ],
+    "allowed_assumptions": [
+      "Classical_Prop.classic",
+      "FunctionalExtensionality.functional_extensionality_dep",
+      "PrimArray.array",
+      "PrimInt63.eqb",
+      "PrimInt63.int",
+      "PrimInt63.land",
+      "PrimInt63.leb",
+      "PrimInt63.lor",
+      "PrimInt63.lsl",
+      "PrimInt63.lsr",
+      "PrimInt63.ltb",
+      "PrimInt63.sub",
+      "PrimString.compare",
+      "PrimString.get",
+      "PrimString.length",
+      "PrimString.string"
+    ],
+    "typed_source_sha256": "efcd95d37c087b5005140af9800771953763b6b0784cc4e4d6936a288c0f1661",
+    "additional_roots": []
+  },
+  "providers": {
+    "module": "RuntimeProviders",
+    "namespace": "VnullAudits",
+    "terms": [
+      "VNULL_RUNTIME_LOG_SET_LEVEL",
+      "VNULL_RUNTIME_FREEP_NULL",
+      "VNULL_RUNTIME_FREEP_LIVE",
+      "VNULL_RUNTIME_MALLOCZ",
+      "VNULL_RUNTIME_MALLOC",
+      "VNULL_RUNTIME_FUNCTION_CONTRACTS"
+    ],
+    "allowed_assumptions": [
+      "Classical_Prop.classic",
+      "FunctionalExtensionality.functional_extensionality_dep",
+      "PrimArray.array",
+      "PrimInt63.eqb",
+      "PrimInt63.int",
+      "PrimInt63.land",
+      "PrimInt63.leb",
+      "PrimInt63.lor",
+      "PrimInt63.lsl",
+      "PrimInt63.lsr",
+      "PrimInt63.ltb",
+      "PrimInt63.sub",
+      "PrimString.compare",
+      "PrimString.get",
+      "PrimString.length",
+      "PrimString.string"
+    ],
+    "typed_source_sha256": "71efcd0ece5f4fe4a4584542210e0feffce23c036cdfd16036aa28ab1294c8ff",
+    "additional_roots": []
+  },
+  "final": {
+    "module": "Final",
+    "namespace": "VnullAudits",
+    "terms": [
+      "VNULL_PLAIN_HALTS",
+      "VNULL_NO_LEAK_COUNT",
+      "VNULL_NO_LEAK_EXACT"
+    ],
+    "allowed_assumptions": [
+      "Classical_Prop.classic",
+      "FunctionalExtensionality.functional_extensionality_dep",
+      "PrimArray.array",
+      "PrimInt63.eqb",
+      "PrimInt63.int",
+      "PrimInt63.land",
+      "PrimInt63.leb",
+      "PrimInt63.lor",
+      "PrimInt63.lsl",
+      "PrimInt63.lsr",
+      "PrimInt63.ltb",
+      "PrimInt63.sub",
+      "PrimString.compare",
+      "PrimString.get",
+      "PrimString.length",
+      "PrimString.string"
+    ],
+    "typed_source_sha256": "6645f1ec75fe9bbd240b104b04f24a9986e4ebafeaa57387f6012fb505b0b265",
+    "additional_roots": []
+  }
+}

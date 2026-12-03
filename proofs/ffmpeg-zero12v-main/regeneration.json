@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "harness": "ffmpeg_AV_CODEC_ID_ZERO12V_fuzzer",
+  "text_groups": 32,
+  "codec_symbols": {
+    "CS_codec": "ff_zero12v_decoder",
+    "CS_decode": "zero12v_decode_frame",
+    "CS_init": "zero12v_decode_init"
+  },
+  "notes": "elf_snapshot.py is the LPS c7 tools copy; it reproduces VNULL's checked Plain.v and hex segments byte-identically from the VNULL ELF (checked 2026-11-17). The image representation consumed by c0dd is unchanged.",
+  "inputs": {
+    "elf": {
+      "path": "../../runs/zero12v-body/world/bin/ffmpeg_AV_CODEC_ID_ZERO12V_fuzzer.plain",
+      "sha256": "89fed2aec52031cc716fb5ad3fb6e878a02f2dae856a21f7c594b63b173a7383"
+    },
+    "twin": {
+      "path": "../../runs/zero12v-body/world/bin/ffmpeg-ffmpeg_AV_CODEC_ID_ZERO12V_fuzzer-repro",
+      "sha256": "c7953f183aec5bd1aaa5c3813a7f35cd2bc6d4cb6eaa69f9a4231b7d18ab1443"
+    },
+    "symbols": {
+      "path": "../../runs/zero12v-body/world/binary/symbols.tsv",
+      "sha256": "eea7a251c75091fd057417f838d8550092f4179a76c05debf60af3b0cec64687"
+    },
+    "reference_sheet": {
+      "path": "../ffmpeg-vnull/theories/Image/Support/Reusable/YAddr.v",
+      "sha256": "83770feb62a12a1dd122086ae3c0be81af46943049b5238ed2dd2b2fd5ffb172"
+    },
+    "reference_twin": {
+      "path": "../../sources/ffmpeg/FFmpeg/.proof-build/bcbc18326497/artifacts/ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer/ffmpeg-ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer-repro",
+      "sha256": "57231d9a26bcf76b47af2d7d61bcc01557d91900f9beec396a7cfc448420a889"
+    },
+    "reference_symbols": {
+      "path": "../../sources/ffmpeg/FFmpeg/.proof-build/bcbc18326497/proof-inputs/vnull-new.tsv",
+      "sha256": "c7a3783e2707bcc74b086f92308352f7f7b169ced0d784a06280a87a023a0bcb"
+    },
+    "footprint": {
+      "path": "image-inputs/footprint.txt",
+      "sha256": "55a864f8966f9c028fca2ce4254c2cad6aadd6a84fae98264aa18fea38e2a571"
+    },
+    "code_functions": {
+      "path": "image-inputs/code-functions.json",
+      "sha256": "9280a9e41062b27a78fa2c567c5852cef5465e469c950f7dce09d61d3ea8d42c"
+    },
+    "lps_pin": "c0dd863a0f8f307beca7f2ee5cb4d7686a875779"
+  },
+  "generators": {
+    "elf_snapshot": {
+      "path": "../../repos/rocq-linux-process-semantics/lps-c7fbb82e/tools/elf_snapshot.py",
+      "sha256": "a87b10bdcc4eee5c1b79ccdc651340153ff7860cf533d039c104ec63dc2f4915"
+    },
+    "gen_yaddr": {
+      "path": "../../tools/proof-kit/gen_yaddr.py",
+      "sha256": "a95887d12ca3cd273e98c2ac5e8cd293b04427951af6bea26e24c50c64296f4a"
+    },
+    "gen_text": {
+      "path": "../../tools/proof-kit/gen_text.py",
+      "sha256": "0a7ef01ccd6656e45c700634bfb62a03a4854ce29152d6ecd59697766a55da49"
+    },
+    "regenerate_image": {
+      "path": "../../tools/ffmpeg-main/regenerate_image.py",
+      "sha256": "63e92feaa771ebd60fbb89e557abd8d4cf8ffa565f195e1bd18698ffe2c1a076"
+    }
+  },
+  "outputs": {
+    "theories/Image/Project/images/Plain.v": "609813510d04bad639cd5c90728095d362b956aaba01ef3ed866bbbe70bcdd34",
+    "theories/Image/Project/images/Plain_seg_000.hex": "9c74d65ed7edc28110ce149a9759381b092ad9b316d4b9e7e7d53826ecdf5b08",
+    "theories/Image/Project/images/Plain_seg_001.hex": "cc2e05f1f871d6ab896a82579108263a5afefdc8649bf8371bd5bd01593eb1f8",
+    "theories/Image/Project/images/Plain_seg_002.hex": "a05319d14694f0d5f6a3f19df6d94f878c36b21145ade9f2f77a53d7623cb3ad",
+    "theories/Image/Project/images/Plain_seg_003.hex": "10dfd502c6acd53ed63c290c3ed0ce331f01d437dfa9abe3513155d31a489b43",
+    "theories/Image/Support/CodecSites.v": "f0d435e25e67fb7decbddad54af42d18bd7ee74d6417b712281b3f2233c9ff39",
+    "theories/Image/Support/CodecSyms.v": "182dcdd33e833cbacae4b43f64bff040499ee4abcce365621a0cbb1bdfaf7b32",
+    "theories/Image/Support/Reusable/YAddr.v": "1caca549d2c16b760f59ba8b89e27f74de917e569cdbe326a860f1cfb1cf3fca",
+    "theories/Image/Support/Sites/Zero12vBody.v": "36d82e6a1b987b4528f2ce9c147202073b545e151c9f01ea1e5fce7168bdad28",
+    "theories/Image/Support/Text/All.v": "d13960f29693f2e044403d7db8a5438a8632acf4b9cc84ff807525d5a2e98512",
+    "theories/Image/Support/Text/avcodec/part01.v": "8301458e191503f5e4ac97b7df6344fc42f01074aa44811ff14888adf5176429",
+    "theories/Image/Support/Text/avcodec/part02.v": "0aab3e999c38d5ef4de80a9a3708b823c4425ac23207be720de4656554665d3a",
+    "theories/Image/Support/Text/avcodec/part03.v": "b713a0f45d1047caeb311f03de1799a47c0979297a2421c05de4bd6e79577250",
+    "theories/Image/Support/Text/avcodec/part04.v": "18331ef59a2a6e0afcfb03d9e58b4d6396ba65c7554e7d81b3382d4efc061a88",
+    "theories/Image/Support/Text/avcodec/part05.v": "fa04a0651ac7ca0429c63fdc42ceed32e82a555cdf216fc998298a4514c97934",
+    "theories/Image/Support/Text/avcodec/part06.v": "144263bf1c9b8293792c6b9f90ce0f535325a28327fb98b607b37052923f8166",
+    "theories/Image/Support/Text/avcodec/part07.v": "9670ae4c67523b49d606c469cfb803f7645dde54fdc3782231d2e082cc408f82",
+    "theories/Image/Support/Text/avutil/part01.v": "22b9ba9f019b93698d4c31415c5f7ebd8a6e6da0e4f44ec1dc850bed9c64a63e",
+    "theories/Image/Support/Text/avutil/part02.v": "3d46a8f3c41312c803cb70709c5e7ab084ceafce15ea5f038689301d26646ae5",
+    "theories/Image/Support/Text/avutil/part03.v": "be5e0fc28ea8d227fe7d5af96e335f59437952eec1541643b30941054dbed40f",
+    "theories/Image/Support/Text/avutil/part04.v": "aa0e71a5dccd144d8f8cc9592f0b97a942cdfd67b04b0e6a8e44005ad93f14f9",
+    "theories/Image/Support/Text/avutil/part05.v": "325dc91a5b60f9592195f98331730589207ba0154c798c2417b69fbb1f71d08c",
+    "theories/Image/Support/Text/avutil/part06.v": "d121bc6601889923db977abcbce4c4e67e51d357b3ad468f5e563be658dcda15",
+    "theories/Image/Support/Text/avutil/part07.v": "ed3b1115a4f279541bea4babe2294ffc037bee5fb636e580b31ae10d6f33985d",
+    "theories/Image/Support/Text/avutil/part08.v": "558acd0820e47a9ea5eb3848c9f21955d696525b8b42d343192c3644921daef6",
+    "theories/Image/Support/Text/avutil/part09.v": "6250c4d06c64265a67a248fa70614b7c7816dadfddc106c8b95d516c54eabf78",
+    "theories/Image/Support/Text/avutil/part10.v": "188dba98dfcda516a5c6197d331286b20baafa36a03bf4301f368bf36aa41161",
+    "theories/Image/Support/Text/avutil/part11.v": "3ea3f47335221acb5b7eae16eeaf74f03bd64e1b1c45cbbdf4fbfd96d0470914",
+    "theories/Image/Support/Text/driver/part01.v": "ec1ecb1f108954dbfc44ddc471137c0da76ea87c0f0cf201965bf2484a4f5bf4",
+    "theories/Image/Support/Text/harness/part01.v": "80216a61618516efd71f20257bd6396dd2b3cd35c9545a10b049672413caf62f",
+    "theories/Image/Support/Text/libc/part01.v": "6892f834b48a4ea0d84b2e6ed570917eea49ffc44ce7678a13e011a0ce6c6404",
+    "theories/Image/Support/Text/libc/part02.v": "82f193c060ac34a5c5983e8b218b89526525b89dbe169e51ac71b2ce6dd8ac61",
+    "theories/Image/Support/Text/libc/part03.v": "4a62f82436419f796b666e6878ce1f0af4f884bf9480f74bc05e7044d5c9d9b4",
+    "theories/Image/Support/Text/libc/part04.v": "fc5b4f01a31e68c2e65994138a54058ed1b3e3277177a40ff2440ef5751d8da3",
+    "theories/Image/Support/Text/libc/part05.v": "b471f4281c790dba96d575ecb4efb7355b4ff421f3d9cdc795a4891d1d0afa9f",
+    "theories/Image/Support/Text/libc/part06.v": "ad860f669227d8242387421ca97c7080940e16e7fc0aebf4cc0e55c45f9521e2",
+    "theories/Image/Support/Text/libc/part07.v": "a13783fc0231e07ee26a54ea141dcdfc2ae9468c1da7dd64546953c08f0743b8",
+    "theories/Image/Support/Text/libc/part08.v": "025817786c65af293c35208ad941601d5495382622e0ffc5d478a6b602eaf339",
+    "theories/Image/Support/Text/libc/part09.v": "ad93100000cfed78f65352e574a93fe8c44a9ad44cb32a5136187cca1331d7eb",
+    "theories/Image/Support/Text/libc/part10.v": "5e37d85b961fd0c97afe3aa3d958b0f30328755a66366418af803784264f3297",
+    "theories/Image/Support/Text/libc/part11.v": "fb9df39c4f2e59853fdad11a1dd7398cbddc6c88e673f3282f2a78005ad80c7e",
+    "theories/Image/Support/Text/libc/part12.v": "4fd8900d31faf7181e86b63694cf2f3ee2857fe154bcbc755da7b51d45d69069",
+    "theories/Image/Support/Text/other/part01.v": "ffb8f3f48bba69ce439b5bcc392bed6fc0b2f43213adf568c9d6771331f8bf71"
+  },
+  "codec_sites": {
+    "CA_decode_frame": "zero12v_decode_frame",
+    "CA_y216_decode_init": "zero12v_decode_init",
+    "CA_y216_decode_init_ret": "zero12v_decode_init+0x40",
+    "CA_y216_log_fmt": ".rodata+0x18f54",
+    "CA_ff_get_buffer": "ff_get_buffer",
+    "CA_decode_data_free": "decode_data_free",
+    "CA_av_buffer_default_free": "av_buffer_default_free",
+    "CA_av_free": "av_free",
+    "CA_av_malloc": "av_malloc",
+    "CA_max_alloc_size": "max_alloc_size",
+    "CA_malloc_replaced": "__malloc_replaced",
+    "CA_fgb2": "fuzz_get_buffer2",
+    "CA_fgb2_p0a8": "fuzz_get_buffer2+0xa8",
+    "CA_fgb2_p0e4": "fuzz_get_buffer2+0xe4",
+    "CA_fgb2_p14c": "fuzz_get_buffer2+0x14c",
+    "CA_fgb2_p164": "fuzz_get_buffer2+0x164",
+    "CA_fgb2_p194": "fuzz_get_buffer2+0x194",
+    "CA_fgb2_p234": "fuzz_get_buffer2+0x234",
+    "CA_alloc_pixels": "alloc_pixels",
+    "CA_max_alloc_pixels": "max_alloc_pixels",
+    "CA_av_cpu_count_printed": "av_cpu_count.printed",
+    "CA_avcodec_align_dimensions2": "avcodec_align_dimensions2",
+    "CA_avcodec_default_get_buffer2": "avcodec_default_get_buffer2",
+    "CA_av_image_fill_linesizes": "av_image_fill_linesizes",
+    "CA_av_image_fill_plane_sizes": "av_image_fill_plane_sizes",
+    "CA_memset": "memset",
+    "CA_av_buffer_allocz": "av_buffer_allocz",
+    "CA_av_buffer_alloc": "av_buffer_alloc",
+    "CA_av_frame_unref": "av_frame_unref",
+    "CA_av_pix_fmt_desc_get": "av_pix_fmt_desc_get",
+    "CA_pixdesc_yuv422p16": "av_pix_fmt_descriptors+0x1490",
+    "CA_align_jt47": ".rodata+0x26c64"
+  },
+  "codec_site_sheets": {
+    "Zero12vBody": {
+      "CA_z12_log_ret": "zero12v_decode_frame+0xe8",
+      "CA_z12_gb_ret": "zero12v_decode_frame+0x140",
+      "CA_z12_ret": "zero12v_decode_frame+0x128",
+      "CA_z12_gh": "zero12v_decode_frame+0x258",
+      "CA_z12_latch": "zero12v_decode_frame+0x1d0",
+      "CA_z12_got_st": "zero12v_decode_frame+0x4ec",
+      "CA_z12_cld": "zero12v_decode_frame+0x174",
+      "CA_z12_cld2": "zero12v_decode_frame+0x178",
+      "CA_z12_yret": "zero12v_decode_frame+0x194",
+      "CA_z12_uret": "zero12v_decode_frame+0x1bc",
+      "CA_z12_memcpy": "memcpy",
+      "CA_z12_kconst": ".rodata+0x24cc8",
+      "CA_z12_kconst_end": ".rodata+0x24cd0",
+      "CA_z12_logfmt_b": ".rodata+0xf8c6",
+      "CA_z12_errno": "builtin_tls+0x24"
+    }
+  }
+}

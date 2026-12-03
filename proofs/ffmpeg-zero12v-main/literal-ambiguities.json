@@ -1,0 +1,5544 @@
+{
+  "literal_guard": [
+    {
+      "file": "theories/Harness/NativeExecution/CanonLib/LibCropD.v",
+      "line": 24,
+      "column": 68,
+      "literal": "65536",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "823fcc1b5b723aa02a4bd905c51a3a179ecc0df70f55f7abfce2e3e59cecf2ed",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 63,
+      "column": 19,
+      "literal": "0x1f9748",
+      "value": "0x1f9748",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x833d0",
+          "auipc": "0x833cc"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83460",
+          "auipc": "0x8345c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83510",
+          "auipc": "0x8350c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x835d0",
+          "auipc": "0x835cc"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_log_callback",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 63,
+      "column": 29,
+      "literal": "0x1f9750",
+      "value": "0x1f9750",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x83290",
+          "auipc": "0x8328c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83688",
+          "auipc": "0x83684"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "use_color",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 63,
+      "column": 41,
+      "literal": "0x1f9760",
+      "value": "0x1f9760",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x83fa0",
+          "auipc": "0x83f9c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84024",
+          "auipc": "0x84020"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84068",
+          "auipc": "0x84064"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84134",
+          "auipc": "0x84130"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84328",
+          "auipc": "0x84324"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x843b8",
+          "auipc": "0x843b4"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84470",
+          "auipc": "0x8446c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84548",
+          "auipc": "0x84544"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84610",
+          "auipc": "0x8460c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x846d4",
+          "auipc": "0x846d0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84760",
+          "auipc": "0x8475c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x848a4",
+          "auipc": "0x848a0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84a94",
+          "auipc": "0x84a90"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84b58",
+          "auipc": "0x84b54"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84c24",
+          "auipc": "0x84c20"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "max_alloc_size",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 63,
+      "column": 51,
+      "literal": "0x1f9768",
+      "value": "0x1f9768",
+      "new": null,
+      "readings": [
+        {
+          "kind": "symbol",
+          "symbol": "ff_mpeg4_rl_intra",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 78,
+      "column": 34,
+      "literal": "0x10000",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 78,
+      "column": 83,
+      "literal": "0x1d5000",
+      "value": "0x1d5000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x1d5000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "comparison",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 84,
+      "column": 31,
+      "literal": "0x10000",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 84,
+      "column": 46,
+      "literal": "0x23a000",
+      "value": "0x23a000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x23a000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "comparison",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 95,
+      "column": 27,
+      "literal": "0x7d000",
+      "value": "0x7d000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x7d000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 96,
+      "column": 27,
+      "literal": "0x1d5000",
+      "value": "0x1d5000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x1d5000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 97,
+      "column": 27,
+      "literal": "0x1f9000",
+      "value": "0x1f9000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x1f9000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 101,
+      "column": 57,
+      "literal": "65536",
+      "value": "0x10000",
+      "new": "0x10000",
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "address",
+      "rule": "corroborated-agreement",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "segment-base",
+      "policy": "always",
+      "decision": {
+        "reading": {
+          "kind": "bound",
+          "literal": "0x10000"
+        }
+      },
+      "detail": "registered or explicit address occurrence; all discovered address readings agree"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 101,
+      "column": 105,
+      "literal": "512000",
+      "value": "0x7d000",
+      "new": "0x7d000",
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x7d000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "address",
+      "rule": "corroborated-agreement",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "segment-base",
+      "policy": "always",
+      "decision": {
+        "reading": {
+          "kind": "bound",
+          "literal": "0x7d000"
+        }
+      },
+      "detail": "registered or explicit address occurrence; all discovered address readings agree"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 104,
+      "column": 50,
+      "literal": "65536",
+      "value": "0x10000",
+      "new": "0x10000",
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "address",
+      "rule": "corroborated-agreement",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "segment-base",
+      "policy": "always",
+      "decision": {
+        "reading": {
+          "kind": "bound",
+          "literal": "0x10000"
+        }
+      },
+      "detail": "registered or explicit address occurrence; all discovered address readings agree"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 104,
+      "column": 98,
+      "literal": "512000",
+      "value": "0x7d000",
+      "new": "0x7d000",
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x7d000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "address",
+      "rule": "corroborated-agreement",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "segment-base",
+      "policy": "always",
+      "decision": {
+        "reading": {
+          "kind": "bound",
+          "literal": "0x7d000"
+        }
+      },
+      "detail": "registered or explicit address occurrence; all discovered address readings agree"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 111,
+      "column": 152,
+      "literal": "65536",
+      "value": "0x10000",
+      "new": "0x10000",
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "address",
+      "rule": "corroborated-agreement",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "segment-base",
+      "policy": "always",
+      "decision": {
+        "reading": {
+          "kind": "bound",
+          "literal": "0x10000"
+        }
+      },
+      "detail": "registered or explicit address occurrence; all discovered address readings agree"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 112,
+      "column": 152,
+      "literal": "512000",
+      "value": "0x7d000",
+      "new": "0x7d000",
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x7d000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "address",
+      "rule": "corroborated-agreement",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "segment-base",
+      "policy": "always",
+      "decision": {
+        "reading": {
+          "kind": "bound",
+          "literal": "0x7d000"
+        }
+      },
+      "detail": "registered or explicit address occurrence; all discovered address readings agree"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 117,
+      "column": 14,
+      "literal": "0x10000",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 117,
+      "column": 63,
+      "literal": "0x1d5000",
+      "value": "0x1d5000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x1d5000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "comparison",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 121,
+      "column": 27,
+      "literal": "0x7d000",
+      "value": "0x7d000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x7d000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 122,
+      "column": 22,
+      "literal": "65536",
+      "value": "0x10000",
+      "new": "0x10000",
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "address",
+      "rule": "corroborated-agreement",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "segment-base",
+      "policy": "always",
+      "decision": {
+        "reading": {
+          "kind": "bound",
+          "literal": "0x10000"
+        }
+      },
+      "detail": "registered or explicit address occurrence; all discovered address readings agree"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 123,
+      "column": 22,
+      "literal": "512000",
+      "value": "0x7d000",
+      "new": "0x7d000",
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x7d000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "address",
+      "rule": "corroborated-agreement",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "segment-base",
+      "policy": "always",
+      "decision": {
+        "reading": {
+          "kind": "bound",
+          "literal": "0x7d000"
+        }
+      },
+      "detail": "registered or explicit address occurrence; all discovered address readings agree"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 127,
+      "column": 37,
+      "literal": "0x10000",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 127,
+      "column": 60,
+      "literal": "0x23a000",
+      "value": "0x23a000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x23a000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "comparison",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 136,
+      "column": 28,
+      "literal": "65536",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 142,
+      "column": 30,
+      "literal": "65536",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 142,
+      "column": 86,
+      "literal": "65536",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 145,
+      "column": 30,
+      "literal": "65536",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 147,
+      "column": 26,
+      "literal": "65536",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 148,
+      "column": 30,
+      "literal": "65536",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 148,
+      "column": 100,
+      "literal": "65536",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 151,
+      "column": 30,
+      "literal": "65536",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 151,
+      "column": 81,
+      "literal": "65536",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 162,
+      "column": 51,
+      "literal": "65536",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 196,
+      "column": 90,
+      "literal": "0x23a000",
+      "value": "0x23a000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x23a000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 197,
+      "column": 3,
+      "literal": "0x23a000",
+      "value": "0x23a000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x23a000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "comparison",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 223,
+      "column": 45,
+      "literal": "0x1f9738",
+      "value": "0x1f9738",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e62c",
+          "auipc": "0x7e628"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "reset_cpu_flags.default_cpu_flags",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 224,
+      "column": 45,
+      "literal": "0x1f973c",
+      "value": "0x1f973c",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7fc2c",
+          "auipc": "0x7fc28"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x7fc38",
+          "auipc": "0x7fc34"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "cpu_flags",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 225,
+      "column": 45,
+      "literal": "0x209f30",
+      "value": "0x209f30",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e648",
+          "auipc": "0x7e644"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x7faa4",
+          "auipc": "0x7faa0"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "c",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 226,
+      "column": 66,
+      "literal": "0x1f9758",
+      "value": "0x1f9758",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x82ec4",
+          "auipc": "0x82ec0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x834c0",
+          "auipc": "0x834bc"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_log_level",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 299,
+      "column": 69,
+      "literal": "0x10000",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "comparison",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 299,
+      "column": 92,
+      "literal": "0x23a000",
+      "value": "0x23a000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x23a000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "comparison",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 318,
+      "column": 45,
+      "literal": "0x1d5000",
+      "value": "0x1d5000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x1d5000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 318,
+      "column": 79,
+      "literal": "0x1f9000",
+      "value": "0x1f9000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x1f9000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 326,
+      "column": 56,
+      "literal": "0x1f9748",
+      "value": "0x1f9748",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x833d0",
+          "auipc": "0x833cc"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83460",
+          "auipc": "0x8345c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83510",
+          "auipc": "0x8350c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x835d0",
+          "auipc": "0x835cc"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_log_callback",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 326,
+      "column": 66,
+      "literal": "0x1f9750",
+      "value": "0x1f9750",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x83290",
+          "auipc": "0x8328c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83688",
+          "auipc": "0x83684"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "use_color",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 329,
+      "column": 56,
+      "literal": "0x1f9760",
+      "value": "0x1f9760",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x83fa0",
+          "auipc": "0x83f9c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84024",
+          "auipc": "0x84020"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84068",
+          "auipc": "0x84064"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84134",
+          "auipc": "0x84130"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84328",
+          "auipc": "0x84324"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x843b8",
+          "auipc": "0x843b4"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84470",
+          "auipc": "0x8446c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84548",
+          "auipc": "0x84544"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84610",
+          "auipc": "0x8460c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x846d4",
+          "auipc": "0x846d0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84760",
+          "auipc": "0x8475c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x848a4",
+          "auipc": "0x848a0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84a94",
+          "auipc": "0x84a90"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84b58",
+          "auipc": "0x84b54"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84c24",
+          "auipc": "0x84c20"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "max_alloc_size",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/LeafEnt.v",
+      "line": 329,
+      "column": 66,
+      "literal": "0x1f9768",
+      "value": "0x1f9768",
+      "new": null,
+      "readings": [
+        {
+          "kind": "symbol",
+          "symbol": "ff_mpeg4_rl_intra",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5c324f6afb0a79193704050a17be1d87442bfd41ab47a069d2c023ca970a5495",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 74,
+      "column": 36,
+      "literal": "0x1d5000",
+      "value": "0x1d5000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x1d5000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "definition-or-record-field",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 74,
+      "column": 52,
+      "literal": "0x1f9000",
+      "value": "0x1f9000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x1f9000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "comparison",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 76,
+      "column": 9,
+      "literal": "0x10000",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 76,
+      "column": 17,
+      "literal": "0x7d000",
+      "value": "0x7d000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x7d000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 76,
+      "column": 32,
+      "literal": "0x10000",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 76,
+      "column": 62,
+      "literal": "0x7d000",
+      "value": "0x7d000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x7d000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 77,
+      "column": 9,
+      "literal": "0x7d000",
+      "value": "0x7d000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x7d000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 77,
+      "column": 17,
+      "literal": "0x1d5000",
+      "value": "0x1d5000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x1d5000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 77,
+      "column": 33,
+      "literal": "0x7d000",
+      "value": "0x7d000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x7d000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 77,
+      "column": 41,
+      "literal": "0x1d5000",
+      "value": "0x1d5000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x1d5000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 78,
+      "column": 9,
+      "literal": "0x1d5000",
+      "value": "0x1d5000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x1d5000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 78,
+      "column": 18,
+      "literal": "0x1f9000",
+      "value": "0x1f9000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x1f9000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 78,
+      "column": 34,
+      "literal": "0x1d5000",
+      "value": "0x1d5000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x1d5000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 78,
+      "column": 43,
+      "literal": "0x1f9000",
+      "value": "0x1f9000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x1f9000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 79,
+      "column": 9,
+      "literal": "0x1f9000",
+      "value": "0x1f9000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x1f9000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 79,
+      "column": 18,
+      "literal": "0x1f9738",
+      "value": "0x1f9738",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e62c",
+          "auipc": "0x7e628"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "reset_cpu_flags.default_cpu_flags",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 80,
+      "column": 9,
+      "literal": "0x1f9738",
+      "value": "0x1f9738",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e62c",
+          "auipc": "0x7e628"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "reset_cpu_flags.default_cpu_flags",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 80,
+      "column": 18,
+      "literal": "0x1f9740",
+      "value": "0x1f9740",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7fcd8",
+          "auipc": "0x7fcd4"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "cpu_count",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 80,
+      "column": 36,
+      "literal": "0x1f9738",
+      "value": "0x1f9738",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e62c",
+          "auipc": "0x7e628"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "reset_cpu_flags.default_cpu_flags",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 80,
+      "column": 75,
+      "literal": "0x1f973c",
+      "value": "0x1f973c",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7fc2c",
+          "auipc": "0x7fc28"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x7fc38",
+          "auipc": "0x7fc34"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "cpu_flags",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 81,
+      "column": 9,
+      "literal": "0x1f9740",
+      "value": "0x1f9740",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7fcd8",
+          "auipc": "0x7fcd4"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "cpu_count",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 81,
+      "column": 18,
+      "literal": "0x1f9758",
+      "value": "0x1f9758",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x82ec4",
+          "auipc": "0x82ec0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x834c0",
+          "auipc": "0x834bc"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_log_level",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 81,
+      "column": 34,
+      "literal": "0x1f9748",
+      "value": "0x1f9748",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x833d0",
+          "auipc": "0x833cc"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83460",
+          "auipc": "0x8345c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83510",
+          "auipc": "0x8350c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x835d0",
+          "auipc": "0x835cc"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_log_callback",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 81,
+      "column": 43,
+      "literal": "0x1f9750",
+      "value": "0x1f9750",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x83290",
+          "auipc": "0x8328c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83688",
+          "auipc": "0x83684"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "use_color",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 82,
+      "column": 9,
+      "literal": "0x1f9758",
+      "value": "0x1f9758",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x82ec4",
+          "auipc": "0x82ec0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x834c0",
+          "auipc": "0x834bc"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_log_level",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 82,
+      "column": 18,
+      "literal": "0x1f975c",
+      "value": "0x1f975c",
+      "new": null,
+      "readings": [
+        {
+          "kind": "auipc",
+          "pc": "0x8475c"
+        },
+        {
+          "kind": "data",
+          "literal": "0x1f975c"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 82,
+      "column": 36,
+      "literal": "0x1f9758",
+      "value": "0x1f9758",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x82ec4",
+          "auipc": "0x82ec0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x834c0",
+          "auipc": "0x834bc"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_log_level",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 83,
+      "column": 9,
+      "literal": "0x1f975c",
+      "value": "0x1f975c",
+      "new": null,
+      "readings": [
+        {
+          "kind": "auipc",
+          "pc": "0x8475c"
+        },
+        {
+          "kind": "data",
+          "literal": "0x1f975c"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 83,
+      "column": 18,
+      "literal": "0x209f30",
+      "value": "0x209f30",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e648",
+          "auipc": "0x7e644"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x7faa4",
+          "auipc": "0x7faa0"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "c",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 83,
+      "column": 34,
+      "literal": "0x1f9760",
+      "value": "0x1f9760",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x83fa0",
+          "auipc": "0x83f9c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84024",
+          "auipc": "0x84020"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84068",
+          "auipc": "0x84064"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84134",
+          "auipc": "0x84130"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84328",
+          "auipc": "0x84324"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x843b8",
+          "auipc": "0x843b4"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84470",
+          "auipc": "0x8446c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84548",
+          "auipc": "0x84544"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84610",
+          "auipc": "0x8460c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x846d4",
+          "auipc": "0x846d0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84760",
+          "auipc": "0x8475c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x848a4",
+          "auipc": "0x848a0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84a94",
+          "auipc": "0x84a90"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84b58",
+          "auipc": "0x84b54"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84c24",
+          "auipc": "0x84c20"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "max_alloc_size",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 83,
+      "column": 43,
+      "literal": "0x1f9768",
+      "value": "0x1f9768",
+      "new": null,
+      "readings": [
+        {
+          "kind": "symbol",
+          "symbol": "ff_mpeg4_rl_intra",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 84,
+      "column": 9,
+      "literal": "0x209f30",
+      "value": "0x209f30",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e648",
+          "auipc": "0x7e644"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x7faa4",
+          "auipc": "0x7faa0"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "c",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 84,
+      "column": 18,
+      "literal": "0x209f48",
+      "value": "0x209f48",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7fcb0",
+          "auipc": "0x7fcac"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_cpu_count.printed",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 84,
+      "column": 36,
+      "literal": "0x209f30",
+      "value": "0x209f30",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e648",
+          "auipc": "0x7e644"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x7faa4",
+          "auipc": "0x7faa0"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "c",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 85,
+      "column": 9,
+      "literal": "0x209f48",
+      "value": "0x209f48",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7fcb0",
+          "auipc": "0x7fcac"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_cpu_count.printed",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 85,
+      "column": 18,
+      "literal": "0x20ab90",
+      "value": "0x20ab90",
+      "new": null,
+      "readings": [
+        {
+          "kind": "symbol",
+          "symbol": "codec_list",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 86,
+      "column": 9,
+      "literal": "0x20ab90",
+      "value": "0x20ab90",
+      "new": null,
+      "readings": [
+        {
+          "kind": "symbol",
+          "symbol": "codec_list",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 86,
+      "column": 18,
+      "literal": "0x20ab98",
+      "value": "0x20ab98",
+      "new": null,
+      "readings": [
+        {
+          "kind": "object-offset",
+          "symbol": "codec_list",
+          "offset": "0x8"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 87,
+      "column": 9,
+      "literal": "0x20ab98",
+      "value": "0x20ab98",
+      "new": null,
+      "readings": [
+        {
+          "kind": "object-offset",
+          "symbol": "codec_list",
+          "offset": "0x8"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 89,
+      "column": 23,
+      "literal": "0x23a000",
+      "value": "0x23a000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x23a000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 116,
+      "column": 45,
+      "literal": "0x1f9738",
+      "value": "0x1f9738",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e62c",
+          "auipc": "0x7e628"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "reset_cpu_flags.default_cpu_flags",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 117,
+      "column": 45,
+      "literal": "0x1f973c",
+      "value": "0x1f973c",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7fc2c",
+          "auipc": "0x7fc28"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x7fc38",
+          "auipc": "0x7fc34"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "cpu_flags",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 118,
+      "column": 45,
+      "literal": "0x209f30",
+      "value": "0x209f30",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e648",
+          "auipc": "0x7e644"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x7faa4",
+          "auipc": "0x7faa0"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "c",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 119,
+      "column": 70,
+      "literal": "0x1f9758",
+      "value": "0x1f9758",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x82ec4",
+          "auipc": "0x82ec0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x834c0",
+          "auipc": "0x834bc"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_log_level",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 200,
+      "column": 73,
+      "literal": "0x10000",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "comparison",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 200,
+      "column": 96,
+      "literal": "0x23a000",
+      "value": "0x23a000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x23a000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "comparison",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 225,
+      "column": 56,
+      "literal": "0x1f9748",
+      "value": "0x1f9748",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x833d0",
+          "auipc": "0x833cc"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83460",
+          "auipc": "0x8345c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83510",
+          "auipc": "0x8350c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x835d0",
+          "auipc": "0x835cc"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_log_callback",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 225,
+      "column": 66,
+      "literal": "0x1f9750",
+      "value": "0x1f9750",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x83290",
+          "auipc": "0x8328c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83688",
+          "auipc": "0x83684"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "use_color",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 228,
+      "column": 56,
+      "literal": "0x1f9760",
+      "value": "0x1f9760",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x83fa0",
+          "auipc": "0x83f9c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84024",
+          "auipc": "0x84020"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84068",
+          "auipc": "0x84064"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84134",
+          "auipc": "0x84130"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84328",
+          "auipc": "0x84324"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x843b8",
+          "auipc": "0x843b4"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84470",
+          "auipc": "0x8446c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84548",
+          "auipc": "0x84544"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84610",
+          "auipc": "0x8460c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x846d4",
+          "auipc": "0x846d0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84760",
+          "auipc": "0x8475c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x848a4",
+          "auipc": "0x848a0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84a94",
+          "auipc": "0x84a90"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84b58",
+          "auipc": "0x84b54"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84c24",
+          "auipc": "0x84c20"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "max_alloc_size",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvPEntOk.v",
+      "line": 228,
+      "column": 66,
+      "literal": "0x1f9768",
+      "value": "0x1f9768",
+      "new": null,
+      "readings": [
+        {
+          "kind": "symbol",
+          "symbol": "ff_mpeg4_rl_intra",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "5d3c2a692b98052551f0cccbe3986447970848b406f0cd0e4509e5343fad6ae5",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 76,
+      "column": 47,
+      "literal": "0x10000",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "comparison",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 76,
+      "column": 76,
+      "literal": "0x23a000",
+      "value": "0x23a000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x23a000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "comparison",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 78,
+      "column": 46,
+      "literal": "0x10000",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 78,
+      "column": 79,
+      "literal": "0x23a000",
+      "value": "0x23a000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x23a000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 87,
+      "column": 9,
+      "literal": "0x10000",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 87,
+      "column": 17,
+      "literal": "0x7d000",
+      "value": "0x7d000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x7d000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 87,
+      "column": 32,
+      "literal": "0x10000",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 87,
+      "column": 62,
+      "literal": "0x7d000",
+      "value": "0x7d000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x7d000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 88,
+      "column": 9,
+      "literal": "0x7d000",
+      "value": "0x7d000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x7d000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 88,
+      "column": 17,
+      "literal": "0x1d5000",
+      "value": "0x1d5000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x1d5000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 88,
+      "column": 33,
+      "literal": "0x7d000",
+      "value": "0x7d000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x7d000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 88,
+      "column": 41,
+      "literal": "0x1d5000",
+      "value": "0x1d5000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x1d5000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 89,
+      "column": 9,
+      "literal": "0x1d5000",
+      "value": "0x1d5000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x1d5000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 89,
+      "column": 18,
+      "literal": "0x1f9000",
+      "value": "0x1f9000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x1f9000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 90,
+      "column": 9,
+      "literal": "0x1f9000",
+      "value": "0x1f9000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x1f9000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 90,
+      "column": 18,
+      "literal": "0x1f9738",
+      "value": "0x1f9738",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e62c",
+          "auipc": "0x7e628"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "reset_cpu_flags.default_cpu_flags",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 91,
+      "column": 9,
+      "literal": "0x1f9738",
+      "value": "0x1f9738",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e62c",
+          "auipc": "0x7e628"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "reset_cpu_flags.default_cpu_flags",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 91,
+      "column": 18,
+      "literal": "0x1f9740",
+      "value": "0x1f9740",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7fcd8",
+          "auipc": "0x7fcd4"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "cpu_count",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 91,
+      "column": 36,
+      "literal": "0x1f9738",
+      "value": "0x1f9738",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e62c",
+          "auipc": "0x7e628"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "reset_cpu_flags.default_cpu_flags",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 91,
+      "column": 75,
+      "literal": "0x1f973c",
+      "value": "0x1f973c",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7fc2c",
+          "auipc": "0x7fc28"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x7fc38",
+          "auipc": "0x7fc34"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "cpu_flags",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 92,
+      "column": 9,
+      "literal": "0x1f9740",
+      "value": "0x1f9740",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7fcd8",
+          "auipc": "0x7fcd4"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "cpu_count",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 92,
+      "column": 18,
+      "literal": "0x1f9758",
+      "value": "0x1f9758",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x82ec4",
+          "auipc": "0x82ec0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x834c0",
+          "auipc": "0x834bc"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_log_level",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 92,
+      "column": 34,
+      "literal": "0x1f9748",
+      "value": "0x1f9748",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x833d0",
+          "auipc": "0x833cc"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83460",
+          "auipc": "0x8345c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83510",
+          "auipc": "0x8350c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x835d0",
+          "auipc": "0x835cc"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_log_callback",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 92,
+      "column": 43,
+      "literal": "0x1f9750",
+      "value": "0x1f9750",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x83290",
+          "auipc": "0x8328c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83688",
+          "auipc": "0x83684"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "use_color",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 93,
+      "column": 9,
+      "literal": "0x1f9758",
+      "value": "0x1f9758",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x82ec4",
+          "auipc": "0x82ec0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x834c0",
+          "auipc": "0x834bc"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_log_level",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 93,
+      "column": 18,
+      "literal": "0x1f975c",
+      "value": "0x1f975c",
+      "new": null,
+      "readings": [
+        {
+          "kind": "auipc",
+          "pc": "0x8475c"
+        },
+        {
+          "kind": "data",
+          "literal": "0x1f975c"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 93,
+      "column": 36,
+      "literal": "0x1f9758",
+      "value": "0x1f9758",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x82ec4",
+          "auipc": "0x82ec0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x834c0",
+          "auipc": "0x834bc"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_log_level",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 94,
+      "column": 9,
+      "literal": "0x1f975c",
+      "value": "0x1f975c",
+      "new": null,
+      "readings": [
+        {
+          "kind": "auipc",
+          "pc": "0x8475c"
+        },
+        {
+          "kind": "data",
+          "literal": "0x1f975c"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 94,
+      "column": 18,
+      "literal": "0x209f30",
+      "value": "0x209f30",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e648",
+          "auipc": "0x7e644"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x7faa4",
+          "auipc": "0x7faa0"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "c",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 94,
+      "column": 34,
+      "literal": "0x1f9760",
+      "value": "0x1f9760",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x83fa0",
+          "auipc": "0x83f9c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84024",
+          "auipc": "0x84020"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84068",
+          "auipc": "0x84064"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84134",
+          "auipc": "0x84130"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84328",
+          "auipc": "0x84324"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x843b8",
+          "auipc": "0x843b4"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84470",
+          "auipc": "0x8446c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84548",
+          "auipc": "0x84544"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84610",
+          "auipc": "0x8460c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x846d4",
+          "auipc": "0x846d0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84760",
+          "auipc": "0x8475c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x848a4",
+          "auipc": "0x848a0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84a94",
+          "auipc": "0x84a90"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84b58",
+          "auipc": "0x84b54"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84c24",
+          "auipc": "0x84c20"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "max_alloc_size",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 94,
+      "column": 43,
+      "literal": "0x1f9768",
+      "value": "0x1f9768",
+      "new": null,
+      "readings": [
+        {
+          "kind": "symbol",
+          "symbol": "ff_mpeg4_rl_intra",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 95,
+      "column": 9,
+      "literal": "0x209f30",
+      "value": "0x209f30",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e648",
+          "auipc": "0x7e644"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x7faa4",
+          "auipc": "0x7faa0"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "c",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 95,
+      "column": 18,
+      "literal": "0x209f48",
+      "value": "0x209f48",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7fcb0",
+          "auipc": "0x7fcac"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_cpu_count.printed",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 95,
+      "column": 36,
+      "literal": "0x209f30",
+      "value": "0x209f30",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e648",
+          "auipc": "0x7e644"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x7faa4",
+          "auipc": "0x7faa0"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "c",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 96,
+      "column": 9,
+      "literal": "0x209f48",
+      "value": "0x209f48",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7fcb0",
+          "auipc": "0x7fcac"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_cpu_count.printed",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 96,
+      "column": 18,
+      "literal": "0x20ab90",
+      "value": "0x20ab90",
+      "new": null,
+      "readings": [
+        {
+          "kind": "symbol",
+          "symbol": "codec_list",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 97,
+      "column": 9,
+      "literal": "0x20ab90",
+      "value": "0x20ab90",
+      "new": null,
+      "readings": [
+        {
+          "kind": "symbol",
+          "symbol": "codec_list",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 97,
+      "column": 18,
+      "literal": "0x20ab98",
+      "value": "0x20ab98",
+      "new": null,
+      "readings": [
+        {
+          "kind": "object-offset",
+          "symbol": "codec_list",
+          "offset": "0x8"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 98,
+      "column": 9,
+      "literal": "0x20ab98",
+      "value": "0x20ab98",
+      "new": null,
+      "readings": [
+        {
+          "kind": "object-offset",
+          "symbol": "codec_list",
+          "offset": "0x8"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 100,
+      "column": 23,
+      "literal": "0x23a000",
+      "value": "0x23a000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x23a000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 127,
+      "column": 45,
+      "literal": "0x1f9738",
+      "value": "0x1f9738",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e62c",
+          "auipc": "0x7e628"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "reset_cpu_flags.default_cpu_flags",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 128,
+      "column": 45,
+      "literal": "0x1f973c",
+      "value": "0x1f973c",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7fc2c",
+          "auipc": "0x7fc28"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x7fc38",
+          "auipc": "0x7fc34"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "cpu_flags",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 129,
+      "column": 45,
+      "literal": "0x209f30",
+      "value": "0x209f30",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e648",
+          "auipc": "0x7e644"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x7faa4",
+          "auipc": "0x7faa0"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "c",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 130,
+      "column": 70,
+      "literal": "0x1f9758",
+      "value": "0x1f9758",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x82ec4",
+          "auipc": "0x82ec0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x834c0",
+          "auipc": "0x834bc"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_log_level",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 211,
+      "column": 74,
+      "literal": "0x10000",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "comparison",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 211,
+      "column": 97,
+      "literal": "0x23a000",
+      "value": "0x23a000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x23a000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "comparison",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 237,
+      "column": 56,
+      "literal": "0x1f9748",
+      "value": "0x1f9748",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x833d0",
+          "auipc": "0x833cc"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83460",
+          "auipc": "0x8345c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83510",
+          "auipc": "0x8350c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x835d0",
+          "auipc": "0x835cc"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_log_callback",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 237,
+      "column": 66,
+      "literal": "0x1f9750",
+      "value": "0x1f9750",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x83290",
+          "auipc": "0x8328c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83688",
+          "auipc": "0x83684"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "use_color",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 240,
+      "column": 56,
+      "literal": "0x1f9760",
+      "value": "0x1f9760",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x83fa0",
+          "auipc": "0x83f9c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84024",
+          "auipc": "0x84020"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84068",
+          "auipc": "0x84064"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84134",
+          "auipc": "0x84130"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84328",
+          "auipc": "0x84324"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x843b8",
+          "auipc": "0x843b4"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84470",
+          "auipc": "0x8446c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84548",
+          "auipc": "0x84544"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84610",
+          "auipc": "0x8460c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x846d4",
+          "auipc": "0x846d0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84760",
+          "auipc": "0x8475c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x848a4",
+          "auipc": "0x848a0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84a94",
+          "auipc": "0x84a90"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84b58",
+          "auipc": "0x84b54"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84c24",
+          "auipc": "0x84c20"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "max_alloc_size",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/VnEntOk.v",
+      "line": 240,
+      "column": 66,
+      "literal": "0x1f9768",
+      "value": "0x1f9768",
+      "new": null,
+      "readings": [
+        {
+          "kind": "symbol",
+          "symbol": "ff_mpeg4_rl_intra",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "68b916bd121051dd358367eb1d04d44df71ef1688d394dc85390347b82c6728a",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvJ2EntOk.v",
+      "line": 114,
+      "column": 45,
+      "literal": "0x1f9738",
+      "value": "0x1f9738",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e62c",
+          "auipc": "0x7e628"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "reset_cpu_flags.default_cpu_flags",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "a67b50990ebbad605bb1443ee3857c6664342fb31b8727e1d63e86437e580d6e",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvJ2EntOk.v",
+      "line": 115,
+      "column": 45,
+      "literal": "0x1f973c",
+      "value": "0x1f973c",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7fc2c",
+          "auipc": "0x7fc28"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x7fc38",
+          "auipc": "0x7fc34"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "cpu_flags",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "a67b50990ebbad605bb1443ee3857c6664342fb31b8727e1d63e86437e580d6e",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvJ2EntOk.v",
+      "line": 116,
+      "column": 45,
+      "literal": "0x209f30",
+      "value": "0x209f30",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e648",
+          "auipc": "0x7e644"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x7faa4",
+          "auipc": "0x7faa0"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "c",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "a67b50990ebbad605bb1443ee3857c6664342fb31b8727e1d63e86437e580d6e",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvJ2EntOk.v",
+      "line": 117,
+      "column": 72,
+      "literal": "0x1f9758",
+      "value": "0x1f9758",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x82ec4",
+          "auipc": "0x82ec0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x834c0",
+          "auipc": "0x834bc"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_log_level",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "a67b50990ebbad605bb1443ee3857c6664342fb31b8727e1d63e86437e580d6e",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvJ2EntOk.v",
+      "line": 212,
+      "column": 74,
+      "literal": "0x10000",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "a67b50990ebbad605bb1443ee3857c6664342fb31b8727e1d63e86437e580d6e",
+      "context": "comparison",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvJ2EntOk.v",
+      "line": 212,
+      "column": 97,
+      "literal": "0x23a000",
+      "value": "0x23a000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x23a000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "a67b50990ebbad605bb1443ee3857c6664342fb31b8727e1d63e86437e580d6e",
+      "context": "comparison",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvJ2EntOk.v",
+      "line": 238,
+      "column": 56,
+      "literal": "0x1f9748",
+      "value": "0x1f9748",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x833d0",
+          "auipc": "0x833cc"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83460",
+          "auipc": "0x8345c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83510",
+          "auipc": "0x8350c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x835d0",
+          "auipc": "0x835cc"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_log_callback",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "a67b50990ebbad605bb1443ee3857c6664342fb31b8727e1d63e86437e580d6e",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvJ2EntOk.v",
+      "line": 238,
+      "column": 66,
+      "literal": "0x1f9750",
+      "value": "0x1f9750",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x83290",
+          "auipc": "0x8328c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83688",
+          "auipc": "0x83684"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "use_color",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "a67b50990ebbad605bb1443ee3857c6664342fb31b8727e1d63e86437e580d6e",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvJ2EntOk.v",
+      "line": 241,
+      "column": 56,
+      "literal": "0x1f9760",
+      "value": "0x1f9760",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x83fa0",
+          "auipc": "0x83f9c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84024",
+          "auipc": "0x84020"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84068",
+          "auipc": "0x84064"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84134",
+          "auipc": "0x84130"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84328",
+          "auipc": "0x84324"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x843b8",
+          "auipc": "0x843b4"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84470",
+          "auipc": "0x8446c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84548",
+          "auipc": "0x84544"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84610",
+          "auipc": "0x8460c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x846d4",
+          "auipc": "0x846d0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84760",
+          "auipc": "0x8475c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x848a4",
+          "auipc": "0x848a0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84a94",
+          "auipc": "0x84a90"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84b58",
+          "auipc": "0x84b54"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84c24",
+          "auipc": "0x84c20"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "max_alloc_size",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "a67b50990ebbad605bb1443ee3857c6664342fb31b8727e1d63e86437e580d6e",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/DrvJ2EntOk.v",
+      "line": 241,
+      "column": 66,
+      "literal": "0x1f9768",
+      "value": "0x1f9768",
+      "new": null,
+      "readings": [
+        {
+          "kind": "symbol",
+          "symbol": "ff_mpeg4_rl_intra",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "a67b50990ebbad605bb1443ee3857c6664342fb31b8727e1d63e86437e580d6e",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/Aura2EntJ.v",
+      "line": 94,
+      "column": 45,
+      "literal": "0x1f9738",
+      "value": "0x1f9738",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e62c",
+          "auipc": "0x7e628"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "reset_cpu_flags.default_cpu_flags",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "43ec09dfb3fde0b21e461ce57434663648cae31035656ff6f0e541f9b38f3465",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/Aura2EntJ.v",
+      "line": 95,
+      "column": 45,
+      "literal": "0x1f973c",
+      "value": "0x1f973c",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7fc2c",
+          "auipc": "0x7fc28"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x7fc38",
+          "auipc": "0x7fc34"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "cpu_flags",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "43ec09dfb3fde0b21e461ce57434663648cae31035656ff6f0e541f9b38f3465",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/Aura2EntJ.v",
+      "line": 96,
+      "column": 45,
+      "literal": "0x209f30",
+      "value": "0x209f30",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x7e648",
+          "auipc": "0x7e644"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x7faa4",
+          "auipc": "0x7faa0"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "c",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "43ec09dfb3fde0b21e461ce57434663648cae31035656ff6f0e541f9b38f3465",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/Aura2EntJ.v",
+      "line": 97,
+      "column": 72,
+      "literal": "0x1f9758",
+      "value": "0x1f9758",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x82ec4",
+          "auipc": "0x82ec0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x834c0",
+          "auipc": "0x834bc"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_log_level",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "43ec09dfb3fde0b21e461ce57434663648cae31035656ff6f0e541f9b38f3465",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/Aura2EntJ.v",
+      "line": 192,
+      "column": 74,
+      "literal": "0x10000",
+      "value": "0x10000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x10000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "43ec09dfb3fde0b21e461ce57434663648cae31035656ff6f0e541f9b38f3465",
+      "context": "comparison",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/Aura2EntJ.v",
+      "line": 192,
+      "column": 97,
+      "literal": "0x23a000",
+      "value": "0x23a000",
+      "new": null,
+      "readings": [
+        {
+          "kind": "bound",
+          "literal": "0x23a000"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "43ec09dfb3fde0b21e461ce57434663648cae31035656ff6f0e541f9b38f3465",
+      "context": "comparison",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/Aura2EntJ.v",
+      "line": 218,
+      "column": 56,
+      "literal": "0x1f9748",
+      "value": "0x1f9748",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x833d0",
+          "auipc": "0x833cc"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83460",
+          "auipc": "0x8345c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83510",
+          "auipc": "0x8350c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x835d0",
+          "auipc": "0x835cc"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "av_log_callback",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "43ec09dfb3fde0b21e461ce57434663648cae31035656ff6f0e541f9b38f3465",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/Aura2EntJ.v",
+      "line": 218,
+      "column": 66,
+      "literal": "0x1f9750",
+      "value": "0x1f9750",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x83290",
+          "auipc": "0x8328c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x83688",
+          "auipc": "0x83684"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "use_color",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "43ec09dfb3fde0b21e461ce57434663648cae31035656ff6f0e541f9b38f3465",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/Aura2EntJ.v",
+      "line": 221,
+      "column": 56,
+      "literal": "0x1f9760",
+      "value": "0x1f9760",
+      "new": null,
+      "readings": [
+        {
+          "kind": "effective",
+          "pc": "0x83fa0",
+          "auipc": "0x83f9c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84024",
+          "auipc": "0x84020"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84068",
+          "auipc": "0x84064"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84134",
+          "auipc": "0x84130"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84328",
+          "auipc": "0x84324"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x843b8",
+          "auipc": "0x843b4"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84470",
+          "auipc": "0x8446c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84548",
+          "auipc": "0x84544"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84610",
+          "auipc": "0x8460c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x846d4",
+          "auipc": "0x846d0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84760",
+          "auipc": "0x8475c"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x848a4",
+          "auipc": "0x848a0"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84a94",
+          "auipc": "0x84a90"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84b58",
+          "auipc": "0x84b54"
+        },
+        {
+          "kind": "effective",
+          "pc": "0x84c24",
+          "auipc": "0x84c20"
+        },
+        {
+          "kind": "symbol",
+          "symbol": "max_alloc_size",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "43ec09dfb3fde0b21e461ce57434663648cae31035656ff6f0e541f9b38f3465",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/NativeExecution/Aura2EntJ.v",
+      "line": 221,
+      "column": 66,
+      "literal": "0x1f9768",
+      "value": "0x1f9768",
+      "new": null,
+      "readings": [
+        {
+          "kind": "symbol",
+          "symbol": "ff_mpeg4_rl_intra",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "43ec09dfb3fde0b21e461ce57434663648cae31035656ff6f0e541f9b38f3465",
+      "context": "other",
+      "policy": "unknown",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/Structure/OpenCK/CkPosData.v",
+      "line": 54,
+      "column": 32,
+      "literal": "0x7f284",
+      "value": "0x7f284",
+      "new": null,
+      "readings": [
+        {
+          "kind": "pc",
+          "symbol": "LLVMFuzzerTestOneInput",
+          "offset": "0xc9c"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "92baa1d34049d539a285e44e4e642770e1c6ff1db19ddfd8bedd7288fbb49b64",
+      "context": "number-list",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/Structure/OpenCK/CkPosData.v",
+      "line": 54,
+      "column": 41,
+      "literal": "0x7f838",
+      "value": "0x7f838",
+      "new": null,
+      "readings": [
+        {
+          "kind": "pc",
+          "symbol": "LLVMFuzzerTestOneInput",
+          "offset": "0x1250"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "92baa1d34049d539a285e44e4e642770e1c6ff1db19ddfd8bedd7288fbb49b64",
+      "context": "number-list",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Harness/Structure/OpenCK/CkPosData.v",
+      "line": 54,
+      "column": 50,
+      "literal": "0x7e4d4",
+      "value": "0x7e4d4",
+      "new": null,
+      "readings": [
+        {
+          "kind": "pc",
+          "symbol": "target_run",
+          "offset": "0xd8"
+        },
+        {
+          "kind": "return",
+          "pc": "0x7e4d0",
+          "width": 4
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "92baa1d34049d539a285e44e4e642770e1c6ff1db19ddfd8bedd7288fbb49b64",
+      "context": "number-list",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Composition/Aura2VerdictDefs.v",
+      "line": 33,
+      "column": 30,
+      "literal": "0x7f284",
+      "value": "0x7f284",
+      "new": null,
+      "readings": [
+        {
+          "kind": "pc",
+          "symbol": "LLVMFuzzerTestOneInput",
+          "offset": "0xc9c"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "132ebc0af625454904828256b6e34336abfbe3a582188eae49f40e15a771e5c6",
+      "context": "number-list",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Composition/Aura2VerdictDefs.v",
+      "line": 33,
+      "column": 39,
+      "literal": "0x7f838",
+      "value": "0x7f838",
+      "new": null,
+      "readings": [
+        {
+          "kind": "pc",
+          "symbol": "LLVMFuzzerTestOneInput",
+          "offset": "0x1250"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "132ebc0af625454904828256b6e34336abfbe3a582188eae49f40e15a771e5c6",
+      "context": "number-list",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Composition/Aura2VerdictDefs.v",
+      "line": 33,
+      "column": 48,
+      "literal": "0x7e4d4",
+      "value": "0x7e4d4",
+      "new": null,
+      "readings": [
+        {
+          "kind": "pc",
+          "symbol": "target_run",
+          "offset": "0xd8"
+        },
+        {
+          "kind": "return",
+          "pc": "0x7e4d0",
+          "width": 4
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "132ebc0af625454904828256b6e34336abfbe3a582188eae49f40e15a771e5c6",
+      "context": "number-list",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Composition/Aura2VerdictDefs.v",
+      "line": 38,
+      "column": 38,
+      "literal": "0x94f5c",
+      "value": "0x94f5c",
+      "new": null,
+      "readings": [
+        {
+          "kind": "symbol",
+          "symbol": "aura_decode_frame",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "132ebc0af625454904828256b6e34336abfbe3a582188eae49f40e15a771e5c6",
+      "context": "number-list",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Composition/Aura2VerdictDefs.v",
+      "line": 38,
+      "column": 47,
+      "literal": "0x9c288",
+      "value": "0x9c288",
+      "new": null,
+      "readings": [
+        {
+          "kind": "symbol",
+          "symbol": "av_refstruct_unref",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "132ebc0af625454904828256b6e34336abfbe3a582188eae49f40e15a771e5c6",
+      "context": "number-list",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Composition/Aura2VerdictDefs.v",
+      "line": 38,
+      "column": 56,
+      "literal": "0x9a5f0",
+      "value": "0x9a5f0",
+      "new": null,
+      "readings": [
+        {
+          "kind": "symbol",
+          "symbol": "av_frame_move_ref",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "132ebc0af625454904828256b6e34336abfbe3a582188eae49f40e15a771e5c6",
+      "context": "number-list",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Composition/Aura2VerdictDefs.v",
+      "line": 38,
+      "column": 65,
+      "literal": "0x9a730",
+      "value": "0x9a730",
+      "new": null,
+      "readings": [
+        {
+          "kind": "symbol",
+          "symbol": "av_frame_apply_cropping",
+          "offset": "0x0"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "132ebc0af625454904828256b6e34336abfbe3a582188eae49f40e15a771e5c6",
+      "context": "number-list",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    },
+    {
+      "file": "theories/Composition/Aura2VerdictDefs.v",
+      "line": 39,
+      "column": 39,
+      "literal": "0x7f838",
+      "value": "0x7f838",
+      "new": null,
+      "readings": [
+        {
+          "kind": "pc",
+          "symbol": "LLVMFuzzerTestOneInput",
+          "offset": "0x1250"
+        },
+        {
+          "kind": "constant"
+        }
+      ],
+      "class": "ambiguous",
+      "rule": "literal-decision",
+      "source_sha256": "132ebc0af625454904828256b6e34336abfbe3a582188eae49f40e15a771e5c6",
+      "context": "number-list",
+      "policy": "mixed",
+      "detail": "reviewed group decision required"
+    }
+  ],
+  "donor_sha256": "b666aa6b643d04d8ec7e8c0ea8877fbb7dd570fb8726ca47d9424b971a684757",
+  "target_sha256": "c7953f183aec5bd1aaa5c3813a7f35cd2bc6d4cb6eaa69f9a4231b7d18ab1443"
+}

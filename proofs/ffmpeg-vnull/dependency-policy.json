@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "kind": "native",
+  "project_roots": [
+    ".",
+    "../../proof-kit"
+  ],
+  "external_roots": [
+    "../../toolchain"
+  ],
+  "external_files": [
+    "../../harnesses/ffmpeg_AV_CODEC_ID_VNULL_DEC_fuzzer.plain"
+  ],
+  "external_modules": [
+    "Stdlib",
+    "Corelib",
+    "Coq",
+    "stdpp",
+    "Flocq",
+    "ReadFile",
+    "Ltac2",
+    "LinuxProcessSemantics"
+  ],
+  "model_root": "../../dependencies/linux-process-semantics/c0dd863a0f8f307beca7f2ee5cb4d7686a875779",
+  "tool_roots": [
+    "../../tools/proof-kit"
+  ]
+}
