@@ -120,24 +120,3 @@ have not been repeated on this export. In the Docker image the quick check
 passes for both decoders, and the full verification was started for each and
 compiled without error before being stopped; it has not been run to the end
 there.
-
-## Verifying without Docker
-
-Requirements: Rocq 9.2 on OCaml 4.14, Dune >= 3.23, Stdlib, stdpp, Flocq,
-Ltac2, rocq-read-file, Python 3, and `llvm-objdump-14` for ZERO12V's image
-regeneration check.
-
-Point `toolchain` at the opam switch that holds Rocq (the roots' dependency
-policy allows compiler and library files only under that path):
-
-```sh
-ln -s "$(opam var prefix)" toolchain
-```
-
-Then the same two steps, from the repository root:
-
-```sh
-./docker-check.sh                  # quick check, both decoders
-./docker-check.sh verify vnull     # full verification
-./docker-check.sh verify zero12v
-```
