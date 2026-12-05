@@ -1,6 +1,6 @@
 # verify-ffmpeg
 
-Rocq proofs about FFmpeg decoder fuzz harnesses, stated over the compiled
+[Rocq](https://rocq-prover.org/) proofs about [FFmpeg](https://ffmpeg.org/) decoder fuzz harnesses, stated over the compiled
 RISC-V binaries and the
 [Linux process semantics](https://github.com/theorem-labs/rocq-linux-process-semantics)
 (LPS) machine model. Each proof targets two properties of one pinned binary:
@@ -9,8 +9,9 @@ RISC-V binaries and the
 - exact per-call no-leak: each decoder call preserves the multiset of live
   heap blocks.
 
-This repository is a snapshot of two proof roots exported from a private
-working tree. It is not synchronised automatically.
+This repository is a snapshot of proof roots exported from a private
+working tree. It is not synchronised automatically. See the
+[Verify-FFmpeg project overview](https://minkeyrink.com/verify_ffmpeg.html) for background.
 
 ## Status
 
@@ -19,7 +20,7 @@ working tree. It is not synchronised automatically.
 | VNULL (null video decoder) | `proofs/ffmpeg-vnull/` | `bcbc18326497` | **Proved** for the pinned binary and scope. `vnull_plain_halts_final` (`theories/Final/Native/VExactFinal.v`) proves `plain_halts` and exact per-call no-leak with no premises. |
 | ZERO12V (`012v`) | `proofs/ffmpeg-zero12v-main/` | `9a9f834f0d3c` | **Full verification pending.** The public audit requires `ZERO12V_FULL`. It checks all 43 certificate verdicts for the shipped image and applies them to `zero12v_top` to obtain termination and exact per-call no-leak. |
 
-Both use LPS `c0dd863a0f8f` and are scoped to the plain (unsanitised) static
+The listed proofs use LPS `c0dd863a0f8f` and are scoped to the plain (unsanitised) static
 ELF, command-line inputs below 256 MiB, and the harness's own caps. Allowed
 assumptions of every audited term: `Classical_Prop.classic`,
 `functional_extensionality_dep` and 14 Rocq primitives (each root's
@@ -34,8 +35,8 @@ records, receipts and logs that are not part of this repository.
 
 | Path | Contents |
 | --- | --- |
-| `proofs/ffmpeg-vnull/`, `proofs/ffmpeg-zero12v-main/` | The two proof roots: sources, audit gates, `source-manifest.json` (SHA-256 of every input) |
-| `proof-kit/` | The shared ProofKit modules these two roots pin |
+| `proofs/ffmpeg-vnull/`, `proofs/ffmpeg-zero12v-main/` | Proof roots: sources, audit gates, `source-manifest.json` (SHA-256 of every input) |
+| `proof-kit/` | The shared ProofKit modules these roots pin |
 | `tools/` | The checker and build scripts the roots pin |
 | `dependencies/linux-process-semantics/c0dd863a…/` | The LPS model at the pinned commit (MIT, upstream `theories/` projected at this folder) |
 | `repos/rocq-linux-process-semantics/lps-c7fbb82e/tools/elf_snapshot.py` | LPS's ELF-to-Rocq generator, used by the image regeneration check (MIT) |
