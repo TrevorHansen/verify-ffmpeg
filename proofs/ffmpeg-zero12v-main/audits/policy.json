@@ -89,7 +89,8 @@
       "ZERO12V_TOP",
       "ZERO12V_DECODE_CLOSED",
       "ZERO12V_RULES_CLOSED",
-      "ZERO12V_TOP_CONCRETE"
+      "ZERO12V_TOP_CONCRETE",
+      "ZERO12V_FULL"
     ],
     "allowed_assumptions": [
       "Classical_Prop.classic",
@@ -109,7 +110,7 @@
       "PrimString.length",
       "PrimString.string"
     ],
-    "typed_source_sha256": "2db3e13e1900bb8b84694271880919d4dd1fa365221c35ab322b7cda275a96ca",
+    "typed_source_sha256": "a033d4ca37a7f3ac967e0897df888055e2d9399befb1121b987ac22f30d75677",
     "additional_roots": []
   }
 }

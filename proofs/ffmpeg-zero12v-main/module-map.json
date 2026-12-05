@@ -7715,7 +7715,7 @@
     {
       "source": "audits/Top.v",
       "target": "assembly/Audits/Top.v",
-      "sha256": "2db3e13e1900bb8b84694271880919d4dd1fa365221c35ab322b7cda275a96ca"
+      "sha256": "a033d4ca37a7f3ac967e0897df888055e2d9399befb1121b987ac22f30d75677"
     },
     {
       "source": "theories/Composition/Z12WalkDefs.v",
@@ -8676,6 +8676,226 @@
       "source": "theories/Harness/NativeExecution/CertLazy/YP0mL.v",
       "target": "assembly/NativeWorld/Exp/CertLazy/YP0mL.v",
       "sha256": "44f2240c8bc694ae6f7610e200e586f5ff6aa409466061dac1be30429d31a6d7"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VBpcsFirst.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VBpcsFirst.v",
+      "sha256": "93c4bb496a1185e16f2e643ed38e319c414647734c8b7f507015a379936ba2e3"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VBpcsLater.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VBpcsLater.v",
+      "sha256": "c5da6e39a6e5e0a4562304d1713905416c46cef6c0297a1a8fac10ec72f57306"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VBpcstFirst.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VBpcstFirst.v",
+      "sha256": "f18c7ad0c899c8052ea6647b815ef2e255fbb208360dc7898151f4e18ee15047"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VBpcstLater.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VBpcstLater.v",
+      "sha256": "c1ca6a524ed01a02bac2271426aca1dae5174389218e1ae722bf5f74166f1466"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VDimsFirst.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VDimsFirst.v",
+      "sha256": "b5a2fab99e6e22ec0ea50a48beea9d8ab11db3542f56ea3db827bcc445d1c088"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VDimsLater.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VDimsLater.v",
+      "sha256": "eebb089d95aa6f332d8fb8220f1810cc7b941981374d05b33a01a2b92951433d"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VDimstFirst.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VDimstFirst.v",
+      "sha256": "9d050ce1e1cf0ece9b1c5e9879dd655b4a767509f1327401db7985f924d96923"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VDimstLater.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VDimstLater.v",
+      "sha256": "668df0d5f0623d3a8de2a80c8dcfbee4589f47b4533853a4043ca2632c086932"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VEmFirst.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VEmFirst.v",
+      "sha256": "5888029a8eb1913bd459bc717a51e83fc34b88e4e57b87860ba70062a6bad96c"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VEmLater.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VEmLater.v",
+      "sha256": "4ef4ff4e32f51cb3bf3418fbeacde644ec1dafc9d545d26486700e1c3480e33c"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VHL0.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VHL0.v",
+      "sha256": "9f284c133a416cda63e79b7670496fb1d4d716bf9ef4d42fba7a14c8e1f896bc"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VHL1.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VHL1.v",
+      "sha256": "67e0f9e2ace456693608ae1a21b864225a9932248da803de150914f36c9f1d49"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VHL2.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VHL2.v",
+      "sha256": "1b3d58ed66dfce7f07730c99c88336600d07a90ced981b4c4bb48d3dacd88e25"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VHT0.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VHT0.v",
+      "sha256": "6e65c051df92aa103fdf2f6f7260eae358257646a17312dd6a9b55aa3e63799d"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VHT1.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VHT1.v",
+      "sha256": "379801726042c85ea772a1e4f740195a9ad4f5be5b327c55afac0fc1e1af5de0"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VHT2.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VHT2.v",
+      "sha256": "c5ecc0a7ebb5385ffd9fc0bb5eebaead3b7fdf72005a53e5932102f72329149c"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VPosFirst.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VPosFirst.v",
+      "sha256": "58d1ca01dc55e12219ae078f68e5872ef979f200d6b77258f9512cde8e43ced5"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VPosLater.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VPosLater.v",
+      "sha256": "c70ac2b75d3a2616b16f6ac31daacbe749f0655627be58e3c725720d4d6b039f"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VSmBody.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VSmBody.v",
+      "sha256": "beaaee701f2c811c01161c43bf6e6e96b8129193d18e72c722d28fbac972a672"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VSmFirst.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VSmFirst.v",
+      "sha256": "bcb7bfd2e13beb05d7f0a880f7261f7a934a4fc73906e9176e3761f057ee83b7"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VSmLater.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VSmLater.v",
+      "sha256": "b9b2b6095d336d63d43610508700be344e40ba6168f60e67da2c596e4336df8a"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VTailFirst.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VTailFirst.v",
+      "sha256": "45872d1f0a621cb4ccbddf82b7c7d555311a5522aee42f6c4ba2a9a119b5dc62"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VTailLater.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VTailLater.v",
+      "sha256": "de66b160ca51a96a241fd2fa48af2f759f55ca96d35295eaac97e510a38fee37"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VZB00.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VZB00.v",
+      "sha256": "b4b7c31cf6e6d9635eb0b97f3c839f05a31eb1de6c8a123f0ee17d714db67300"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VZB01.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VZB01.v",
+      "sha256": "bf047138daa684035d6cf35457c68b37c7b424cc9d6f50fe8bb5691044a1d273"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VZB02.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VZB02.v",
+      "sha256": "d926a385f48e2f30d55854c7c286b6a96d4d0cdf7f0a6234a3167e26120d8df2"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VZB10.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VZB10.v",
+      "sha256": "ceaab57deadd3e7b9a6d28a4a299b43ed5cdc9325a2766bb4c8af078d8ebd740"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VZB11.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VZB11.v",
+      "sha256": "5360b2fbc5c0fcb2de57e88e15d3adf09739abd26b721b12db4071fbc3dd859b"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VZB12.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VZB12.v",
+      "sha256": "014b88101c7cdf6d69d8da112a1dcaa18454f105879774b96b6ce9cfca222bec"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VZB20.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VZB20.v",
+      "sha256": "5a0f76a173566f0f061ade81916b32bd177e192b180c16ab313580a315b3db49"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VZB21.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VZB21.v",
+      "sha256": "67d619c1ed4e26b8b18555163089d84f944c75eecab5cf757fd552c5d278b124"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VZB22.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VZB22.v",
+      "sha256": "3ac4a88e00d719bd2cf1ca2dd5d888ae3b5428e0a5921d59251ef1cfdfcf1940"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VZB30.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VZB30.v",
+      "sha256": "8b71d126b283d52678f1947cbc0024a6ac6a0f4a79818ca10c1a10989ca2b538"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VZB31.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VZB31.v",
+      "sha256": "52841e02cca49dd7f700e9a05bece874d938c5638691c04d0d6073aec6df8478"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VZB32.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VZB32.v",
+      "sha256": "31735e0c2fabd0db716467f8ceb39648e93adfb4ea2e4171ee124fb72197a5f2"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VZF0.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VZF0.v",
+      "sha256": "8a294ff0d782778bc3114239d561b3abf1d314f62d1bb24a45eb76466575b818"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VZF1.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VZF1.v",
+      "sha256": "af850818e30309c9a7ea034bbbabc0a9df6212766b05a81725d608ef0a1201e2"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VZF2.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VZF2.v",
+      "sha256": "3b2f9084e11fd0498b4fcd08a82c340831e762ea8b8a4ce2870c5c763cd88799"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VZF3.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VZF3.v",
+      "sha256": "7daa561b82c1d44568b8ce2b722d7d079e8bab29107c0f1e03daa93b6f017747"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VZL0.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VZL0.v",
+      "sha256": "c2279f7d18848808652b76170a86492cd9d5f02fc13f0f9f86985ce8847f2a35"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VZL1.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VZL1.v",
+      "sha256": "4b277b86c56797154316aa14d6d31d92ef1c41257f8cb0051de4159eadbec6b5"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VZL2.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VZL2.v",
+      "sha256": "895e0d057aaa67dcbfda25dcb51773fe0945b4cdab620f2a5c00dd5d8938b53f"
+    },
+    {
+      "source": "theories/Composition/Verdicts/Z12VZL3.v",
+      "target": "assembly/NativeWorld/ZERO12V/Composition/Verdicts/Z12VZL3.v",
+      "sha256": "83f7d2bec5d7149ade9074ca0b7c6dffe6bd72b7c510bd73d1d5ee2c94429f38"
+    },
+    {
+      "source": "theories/Final/ZERO12VVerified.v",
+      "target": "assembly/NativeWorld/ZERO12V/Final/ZERO12VVerified.v",
+      "sha256": "7c6a43165cabdbdfd7620c936efd8e5d475cd4c402a379a7f1d11b654912edf6"
     }
   ]
 }

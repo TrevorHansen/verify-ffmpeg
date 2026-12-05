@@ -1131,7 +1131,7 @@
       "sha256": "a1da1f5dd77f25ea5ffdb25e7d4cc3dba39d678319f02c9ef427456e32522f31"
     },
     "audits/Top.v": {
-      "sha256": "2db3e13e1900bb8b84694271880919d4dd1fa365221c35ab322b7cda275a96ca"
+      "sha256": "a033d4ca37a7f3ac967e0897df888055e2d9399befb1121b987ac22f30d75677"
     },
     "theories/Codec/Alloc/AllocFacts.v": {
       "sha256": "c10b75023b3d48a007f734ec7dc5c4ac36f962e7492516d2e16155ea9a01471e"
@@ -4702,6 +4702,138 @@
     },
     "theories/Specs/ContractForm.v": {
       "sha256": "98a2930c395388ea9cadc9e492a3d64af6651351d57d2cc8ce6e08144062663b"
+    },
+    "theories/Composition/Verdicts/Z12VBpcsFirst.v": {
+      "sha256": "93c4bb496a1185e16f2e643ed38e319c414647734c8b7f507015a379936ba2e3"
+    },
+    "theories/Composition/Verdicts/Z12VBpcsLater.v": {
+      "sha256": "c5da6e39a6e5e0a4562304d1713905416c46cef6c0297a1a8fac10ec72f57306"
+    },
+    "theories/Composition/Verdicts/Z12VBpcstFirst.v": {
+      "sha256": "f18c7ad0c899c8052ea6647b815ef2e255fbb208360dc7898151f4e18ee15047"
+    },
+    "theories/Composition/Verdicts/Z12VBpcstLater.v": {
+      "sha256": "c1ca6a524ed01a02bac2271426aca1dae5174389218e1ae722bf5f74166f1466"
+    },
+    "theories/Composition/Verdicts/Z12VDimsFirst.v": {
+      "sha256": "b5a2fab99e6e22ec0ea50a48beea9d8ab11db3542f56ea3db827bcc445d1c088"
+    },
+    "theories/Composition/Verdicts/Z12VDimsLater.v": {
+      "sha256": "eebb089d95aa6f332d8fb8220f1810cc7b941981374d05b33a01a2b92951433d"
+    },
+    "theories/Composition/Verdicts/Z12VDimstFirst.v": {
+      "sha256": "9d050ce1e1cf0ece9b1c5e9879dd655b4a767509f1327401db7985f924d96923"
+    },
+    "theories/Composition/Verdicts/Z12VDimstLater.v": {
+      "sha256": "668df0d5f0623d3a8de2a80c8dcfbee4589f47b4533853a4043ca2632c086932"
+    },
+    "theories/Composition/Verdicts/Z12VEmFirst.v": {
+      "sha256": "5888029a8eb1913bd459bc717a51e83fc34b88e4e57b87860ba70062a6bad96c"
+    },
+    "theories/Composition/Verdicts/Z12VEmLater.v": {
+      "sha256": "4ef4ff4e32f51cb3bf3418fbeacde644ec1dafc9d545d26486700e1c3480e33c"
+    },
+    "theories/Composition/Verdicts/Z12VHL0.v": {
+      "sha256": "9f284c133a416cda63e79b7670496fb1d4d716bf9ef4d42fba7a14c8e1f896bc"
+    },
+    "theories/Composition/Verdicts/Z12VHL1.v": {
+      "sha256": "67e0f9e2ace456693608ae1a21b864225a9932248da803de150914f36c9f1d49"
+    },
+    "theories/Composition/Verdicts/Z12VHL2.v": {
+      "sha256": "1b3d58ed66dfce7f07730c99c88336600d07a90ced981b4c4bb48d3dacd88e25"
+    },
+    "theories/Composition/Verdicts/Z12VHT0.v": {
+      "sha256": "6e65c051df92aa103fdf2f6f7260eae358257646a17312dd6a9b55aa3e63799d"
+    },
+    "theories/Composition/Verdicts/Z12VHT1.v": {
+      "sha256": "379801726042c85ea772a1e4f740195a9ad4f5be5b327c55afac0fc1e1af5de0"
+    },
+    "theories/Composition/Verdicts/Z12VHT2.v": {
+      "sha256": "c5ecc0a7ebb5385ffd9fc0bb5eebaead3b7fdf72005a53e5932102f72329149c"
+    },
+    "theories/Composition/Verdicts/Z12VPosFirst.v": {
+      "sha256": "58d1ca01dc55e12219ae078f68e5872ef979f200d6b77258f9512cde8e43ced5"
+    },
+    "theories/Composition/Verdicts/Z12VPosLater.v": {
+      "sha256": "c70ac2b75d3a2616b16f6ac31daacbe749f0655627be58e3c725720d4d6b039f"
+    },
+    "theories/Composition/Verdicts/Z12VSmBody.v": {
+      "sha256": "beaaee701f2c811c01161c43bf6e6e96b8129193d18e72c722d28fbac972a672"
+    },
+    "theories/Composition/Verdicts/Z12VSmFirst.v": {
+      "sha256": "bcb7bfd2e13beb05d7f0a880f7261f7a934a4fc73906e9176e3761f057ee83b7"
+    },
+    "theories/Composition/Verdicts/Z12VSmLater.v": {
+      "sha256": "b9b2b6095d336d63d43610508700be344e40ba6168f60e67da2c596e4336df8a"
+    },
+    "theories/Composition/Verdicts/Z12VTailFirst.v": {
+      "sha256": "45872d1f0a621cb4ccbddf82b7c7d555311a5522aee42f6c4ba2a9a119b5dc62"
+    },
+    "theories/Composition/Verdicts/Z12VTailLater.v": {
+      "sha256": "de66b160ca51a96a241fd2fa48af2f759f55ca96d35295eaac97e510a38fee37"
+    },
+    "theories/Composition/Verdicts/Z12VZB00.v": {
+      "sha256": "b4b7c31cf6e6d9635eb0b97f3c839f05a31eb1de6c8a123f0ee17d714db67300"
+    },
+    "theories/Composition/Verdicts/Z12VZB01.v": {
+      "sha256": "bf047138daa684035d6cf35457c68b37c7b424cc9d6f50fe8bb5691044a1d273"
+    },
+    "theories/Composition/Verdicts/Z12VZB02.v": {
+      "sha256": "d926a385f48e2f30d55854c7c286b6a96d4d0cdf7f0a6234a3167e26120d8df2"
+    },
+    "theories/Composition/Verdicts/Z12VZB10.v": {
+      "sha256": "ceaab57deadd3e7b9a6d28a4a299b43ed5cdc9325a2766bb4c8af078d8ebd740"
+    },
+    "theories/Composition/Verdicts/Z12VZB11.v": {
+      "sha256": "5360b2fbc5c0fcb2de57e88e15d3adf09739abd26b721b12db4071fbc3dd859b"
+    },
+    "theories/Composition/Verdicts/Z12VZB12.v": {
+      "sha256": "014b88101c7cdf6d69d8da112a1dcaa18454f105879774b96b6ce9cfca222bec"
+    },
+    "theories/Composition/Verdicts/Z12VZB20.v": {
+      "sha256": "5a0f76a173566f0f061ade81916b32bd177e192b180c16ab313580a315b3db49"
+    },
+    "theories/Composition/Verdicts/Z12VZB21.v": {
+      "sha256": "67d619c1ed4e26b8b18555163089d84f944c75eecab5cf757fd552c5d278b124"
+    },
+    "theories/Composition/Verdicts/Z12VZB22.v": {
+      "sha256": "3ac4a88e00d719bd2cf1ca2dd5d888ae3b5428e0a5921d59251ef1cfdfcf1940"
+    },
+    "theories/Composition/Verdicts/Z12VZB30.v": {
+      "sha256": "8b71d126b283d52678f1947cbc0024a6ac6a0f4a79818ca10c1a10989ca2b538"
+    },
+    "theories/Composition/Verdicts/Z12VZB31.v": {
+      "sha256": "52841e02cca49dd7f700e9a05bece874d938c5638691c04d0d6073aec6df8478"
+    },
+    "theories/Composition/Verdicts/Z12VZB32.v": {
+      "sha256": "31735e0c2fabd0db716467f8ceb39648e93adfb4ea2e4171ee124fb72197a5f2"
+    },
+    "theories/Composition/Verdicts/Z12VZF0.v": {
+      "sha256": "8a294ff0d782778bc3114239d561b3abf1d314f62d1bb24a45eb76466575b818"
+    },
+    "theories/Composition/Verdicts/Z12VZF1.v": {
+      "sha256": "af850818e30309c9a7ea034bbbabc0a9df6212766b05a81725d608ef0a1201e2"
+    },
+    "theories/Composition/Verdicts/Z12VZF2.v": {
+      "sha256": "3b2f9084e11fd0498b4fcd08a82c340831e762ea8b8a4ce2870c5c763cd88799"
+    },
+    "theories/Composition/Verdicts/Z12VZF3.v": {
+      "sha256": "7daa561b82c1d44568b8ce2b722d7d079e8bab29107c0f1e03daa93b6f017747"
+    },
+    "theories/Composition/Verdicts/Z12VZL0.v": {
+      "sha256": "c2279f7d18848808652b76170a86492cd9d5f02fc13f0f9f86985ce8847f2a35"
+    },
+    "theories/Composition/Verdicts/Z12VZL1.v": {
+      "sha256": "4b277b86c56797154316aa14d6d31d92ef1c41257f8cb0051de4159eadbec6b5"
+    },
+    "theories/Composition/Verdicts/Z12VZL2.v": {
+      "sha256": "895e0d057aaa67dcbfda25dcb51773fe0945b4cdab620f2a5c00dd5d8938b53f"
+    },
+    "theories/Composition/Verdicts/Z12VZL3.v": {
+      "sha256": "83f7d2bec5d7149ade9074ca0b7c6dffe6bd72b7c510bd73d1d5ee2c94429f38"
+    },
+    "theories/Final/ZERO12VVerified.v": {
+      "sha256": "7c6a43165cabdbdfd7620c936efd8e5d475cd4c402a379a7f1d11b654912edf6"
     }
   },
   "shared_files": {
@@ -4951,17 +5083,17 @@
   },
   "build_inputs": {
     "project.json": "272e2aa689966650de1ec3ea37900eb8d0a0b35c7e9805779969ecddc9ee8b6f",
-    "module-map.json": "be8aa1a137f5cb65f895a703d92980ce0acb454dc51a3d9f20772739bb2a7c7f",
+    "module-map.json": "d88e00edd5eab540ffa8ca3dd197fbb7346e68113431d800ed2e23891534578b",
     "check.py": "97eb8d5d70eeaf31456b3a1e18e159fa9e593e80d302fc8ef4c15768209695e2",
     ".gitignore": "739a15ae8246f878a725c2eef7368a7216acaa30b7e77424d30ffe7db5e39712",
     "dune-project": "afd23180748647986578e5ff5a89a12302ae361278af9cb23703b3f708b4cd3b",
     "dune": "d1a1824f8951b1db085e7306029a24ad5ca1739f534ebbedf03a93943a6c2398",
     "regeneration.json": "0e5cf0b68e1f20e7239ffdad45fdef38db118fc2906cf7879a13f0fd87ae4566",
     "dependency-policy.json": "a3c0140748b35c44868dca803351b4cfd1f96cb38f103baf2402056a8868c894",
-    "layers.json": "fc97c31fdbccb6bea01b2b2752e35062c3449e629e05aa0212b7cb1c1b90abb6",
+    "layers.json": "20fea4cebb92d45d7e56083c2c5fd836b17961a4576893f29e9b8a45e66ea62f",
     "image-inputs/footprint.txt": "55a864f8966f9c028fca2ce4254c2cad6aadd6a84fae98264aa18fea38e2a571",
     "image-inputs/code-functions.json": "9280a9e41062b27a78fa2c567c5852cef5465e469c950f7dce09d61d3ea8d42c",
-    "audits/policy.json": "0505c8420e99dc81876c034ffade09a56529e3497d813b140e58a5561e55ea68",
+    "audits/policy.json": "19a061ed38c366518c8dd13b4680780dc1b6f98bb3c41e9f05d8266b472ff5e7",
     "audits/dune": "698ed4a9ae5f48a41f5424db76ac351f96245f5e9852e4f157ca0d2eea760bac",
     "assembly/Allocator/dune": "f7cf366c584d74622dd749b9619204d642dcd4336a721aae36cec96fba2679ee",
     "assembly/Audits/dune": "96de073ec43c862a981829b8a2fd053caeb7469c6bd00c347150433bccd40514",
@@ -5039,9 +5171,9 @@
     "assembly/NativeWorld/ZERO12V/Codec/Rule/dune": "db098bdeb8c8d0c61d261e2051d3002e9ab19dcaa13cfdcf6b8b1c8056073b08",
     "assembly/NativeWorld/ZERO12V/Codec/Y216/dune": "92c175e397909ed5bdc70f047ca095c4c55cd30753a5fe1c17617c108a893378",
     "assembly/NativeWorld/ZERO12V/Codec/dune": "1e2d50cbb4fed2f40ea4215ab052e29391a9f9faad5d474e5a368c05c283e05e",
-    "assembly/NativeWorld/ZERO12V/Composition/Verdicts/dune": "c67163b39567e313735fae3fe65a42f21678d5551f0ec124aab7a756c51bdd21",
+    "assembly/NativeWorld/ZERO12V/Composition/Verdicts/dune": "e4df645e5645fdab70b1803b3537bc44ac061b7808e55e272754e7c4e56b1e3b",
     "assembly/NativeWorld/ZERO12V/Composition/dune": "00794a4a96fbf9fc501405bbb8805b945e2c20c0015905d15cdc42a91ad33b62",
-    "assembly/NativeWorld/ZERO12V/Final/dune": "13a8c186da4344dc8b58f3670ccab42ae4c1feefbfe437f5e0893e1df92ddaba",
+    "assembly/NativeWorld/ZERO12V/Final/dune": "a5143350d61dc1dc2dce04515defac135bb3b539d26318f011388082f1f76a89",
     "assembly/NativeWorld/ZERO12V/Model/dune": "c2a3010aec4f50056173fdc414e1306d2437a243c0b03678689b39c2f7f5faf5",
     "assembly/NativeWorld/ZERO12V/Specs/dune": "d07798e00b2f4a82bfba55162bf7c2da612c8365938a4d1b214f3083eefdba30",
     "assembly/NativeWorld/dune": "235765c8ba59ed87a1dbc95556dbdeeb8f60a079c6db871cc534634c5fd9a802",
@@ -5068,9 +5200,9 @@
     "assembly/Support/Text/libc/dune": "d5d218e447f4e37b8e75be71e53769b7906a37e92a53b9174570eb8b73908fd3",
     "assembly/Support/Text/other/dune": "e5b3c7cfacd650a1eb4fd425c0653fea1bfe47e259daedefdc3c5ce0f89fde08",
     "assembly/Support/dune": "2b12a8255c98495cd7eff7d116f4369f30acc89d426b1a65a3ac3d0143621bb4",
-    "assembly/config/dune": "81908a29a12c056bbb52c68f5c58cdcc6772995e71f1a837b4979beb600ee58e",
-    "assembly/dune": "d424873cf95bd2b875a11260033cf77328d8f2a524c02b185bcd092fddb4a136",
-    "assembly/meta/dune": "fbb0291a7c440ff2b35dfeaf22bf2bc2ffc85eadba268b2a18e57b2870052802",
+    "assembly/config/dune": "85f2c82a52076220d449f6538f4b12debee3db8d64ba7e014e9c3200be7b6054",
+    "assembly/dune": "92a9d34ef028b8bc14f8fa610024423eb9dfc6eee9dc9a539e9258dae60cd09c",
+    "assembly/meta/dune": "38493efd7112542c2bebc0d7ee5767c0710c264f6c7a1aa1983af293983cb403",
     "licenses/FFmpeg-COPYING.GPLv2": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
     "licenses/FFmpeg-COPYING.GPLv3": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
     "licenses/FFmpeg-COPYING.LGPLv2.1": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30",

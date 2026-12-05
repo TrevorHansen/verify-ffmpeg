@@ -23,6 +23,350 @@
  (deps (sandbox none) "Z12Bindings.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12Bindings.json" %{bin:rocq} (include Z12Bindings.deps.sexp))
  (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12Bindings.json")))
 
-(rule (targets Z12Bindings.deps.sexp Z12DataAll.deps.sexp Z12TopConcrete.deps.sexp)
+(rule (target "Z12VBpcsFirst.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VBpcsFirst.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VBpcsFirst.vo Z12VBpcsFirst.glob .Z12VBpcsFirst.aux Z12VBpcsFirst.compile.log)
+ (deps (sandbox none) "Z12VBpcsFirst.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VBpcsFirst.json" %{bin:rocq} (include Z12VBpcsFirst.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VBpcsFirst.json")))
+
+(rule (target "Z12VBpcsLater.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VBpcsLater.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VBpcsLater.vo Z12VBpcsLater.glob .Z12VBpcsLater.aux Z12VBpcsLater.compile.log)
+ (deps (sandbox none) "Z12VBpcsLater.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VBpcsLater.json" %{bin:rocq} (include Z12VBpcsLater.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VBpcsLater.json")))
+
+(rule (target "Z12VBpcstFirst.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VBpcstFirst.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VBpcstFirst.vo Z12VBpcstFirst.glob .Z12VBpcstFirst.aux Z12VBpcstFirst.compile.log)
+ (deps (sandbox none) "Z12VBpcstFirst.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VBpcstFirst.json" %{bin:rocq} (include Z12VBpcstFirst.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VBpcstFirst.json")))
+
+(rule (target "Z12VBpcstLater.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VBpcstLater.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VBpcstLater.vo Z12VBpcstLater.glob .Z12VBpcstLater.aux Z12VBpcstLater.compile.log)
+ (deps (sandbox none) "Z12VBpcstLater.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VBpcstLater.json" %{bin:rocq} (include Z12VBpcstLater.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VBpcstLater.json")))
+
+(rule (target "Z12VDimsFirst.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VDimsFirst.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VDimsFirst.vo Z12VDimsFirst.glob .Z12VDimsFirst.aux Z12VDimsFirst.compile.log)
+ (deps (sandbox none) "Z12VDimsFirst.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VDimsFirst.json" %{bin:rocq} (include Z12VDimsFirst.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VDimsFirst.json")))
+
+(rule (target "Z12VDimsLater.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VDimsLater.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VDimsLater.vo Z12VDimsLater.glob .Z12VDimsLater.aux Z12VDimsLater.compile.log)
+ (deps (sandbox none) "Z12VDimsLater.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VDimsLater.json" %{bin:rocq} (include Z12VDimsLater.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VDimsLater.json")))
+
+(rule (target "Z12VDimstFirst.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VDimstFirst.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VDimstFirst.vo Z12VDimstFirst.glob .Z12VDimstFirst.aux Z12VDimstFirst.compile.log)
+ (deps (sandbox none) "Z12VDimstFirst.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VDimstFirst.json" %{bin:rocq} (include Z12VDimstFirst.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VDimstFirst.json")))
+
+(rule (target "Z12VDimstLater.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VDimstLater.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VDimstLater.vo Z12VDimstLater.glob .Z12VDimstLater.aux Z12VDimstLater.compile.log)
+ (deps (sandbox none) "Z12VDimstLater.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VDimstLater.json" %{bin:rocq} (include Z12VDimstLater.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VDimstLater.json")))
+
+(rule (target "Z12VEmFirst.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VEmFirst.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VEmFirst.vo Z12VEmFirst.glob .Z12VEmFirst.aux Z12VEmFirst.compile.log)
+ (deps (sandbox none) "Z12VEmFirst.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VEmFirst.json" %{bin:rocq} (include Z12VEmFirst.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VEmFirst.json")))
+
+(rule (target "Z12VEmLater.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VEmLater.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VEmLater.vo Z12VEmLater.glob .Z12VEmLater.aux Z12VEmLater.compile.log)
+ (deps (sandbox none) "Z12VEmLater.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VEmLater.json" %{bin:rocq} (include Z12VEmLater.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VEmLater.json")))
+
+(rule (target "Z12VHL0.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VHL0.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VHL0.vo Z12VHL0.glob .Z12VHL0.aux Z12VHL0.compile.log)
+ (deps (sandbox none) "Z12VHL0.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VHL0.json" %{bin:rocq} (include Z12VHL0.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VHL0.json")))
+
+(rule (target "Z12VHL1.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VHL1.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VHL1.vo Z12VHL1.glob .Z12VHL1.aux Z12VHL1.compile.log)
+ (deps (sandbox none) "Z12VHL1.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VHL1.json" %{bin:rocq} (include Z12VHL1.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VHL1.json")))
+
+(rule (target "Z12VHL2.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VHL2.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VHL2.vo Z12VHL2.glob .Z12VHL2.aux Z12VHL2.compile.log)
+ (deps (sandbox none) "Z12VHL2.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VHL2.json" %{bin:rocq} (include Z12VHL2.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VHL2.json")))
+
+(rule (target "Z12VHT0.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VHT0.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VHT0.vo Z12VHT0.glob .Z12VHT0.aux Z12VHT0.compile.log)
+ (deps (sandbox none) "Z12VHT0.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VHT0.json" %{bin:rocq} (include Z12VHT0.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VHT0.json")))
+
+(rule (target "Z12VHT1.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VHT1.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VHT1.vo Z12VHT1.glob .Z12VHT1.aux Z12VHT1.compile.log)
+ (deps (sandbox none) "Z12VHT1.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VHT1.json" %{bin:rocq} (include Z12VHT1.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VHT1.json")))
+
+(rule (target "Z12VHT2.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VHT2.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VHT2.vo Z12VHT2.glob .Z12VHT2.aux Z12VHT2.compile.log)
+ (deps (sandbox none) "Z12VHT2.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VHT2.json" %{bin:rocq} (include Z12VHT2.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VHT2.json")))
+
+(rule (target "Z12VPosFirst.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VPosFirst.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VPosFirst.vo Z12VPosFirst.glob .Z12VPosFirst.aux Z12VPosFirst.compile.log)
+ (deps (sandbox none) "Z12VPosFirst.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VPosFirst.json" %{bin:rocq} (include Z12VPosFirst.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VPosFirst.json")))
+
+(rule (target "Z12VPosLater.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VPosLater.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VPosLater.vo Z12VPosLater.glob .Z12VPosLater.aux Z12VPosLater.compile.log)
+ (deps (sandbox none) "Z12VPosLater.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VPosLater.json" %{bin:rocq} (include Z12VPosLater.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VPosLater.json")))
+
+(rule (target "Z12VSmBody.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VSmBody.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VSmBody.vo Z12VSmBody.glob .Z12VSmBody.aux Z12VSmBody.compile.log)
+ (deps (sandbox none) "Z12VSmBody.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VSmBody.json" %{bin:rocq} (include Z12VSmBody.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VSmBody.json")))
+
+(rule (target "Z12VSmFirst.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VSmFirst.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VSmFirst.vo Z12VSmFirst.glob .Z12VSmFirst.aux Z12VSmFirst.compile.log)
+ (deps (sandbox none) "Z12VSmFirst.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VSmFirst.json" %{bin:rocq} (include Z12VSmFirst.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VSmFirst.json")))
+
+(rule (target "Z12VSmLater.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VSmLater.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VSmLater.vo Z12VSmLater.glob .Z12VSmLater.aux Z12VSmLater.compile.log)
+ (deps (sandbox none) "Z12VSmLater.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VSmLater.json" %{bin:rocq} (include Z12VSmLater.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VSmLater.json")))
+
+(rule (target "Z12VTailFirst.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VTailFirst.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VTailFirst.vo Z12VTailFirst.glob .Z12VTailFirst.aux Z12VTailFirst.compile.log)
+ (deps (sandbox none) "Z12VTailFirst.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VTailFirst.json" %{bin:rocq} (include Z12VTailFirst.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VTailFirst.json")))
+
+(rule (target "Z12VTailLater.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VTailLater.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VTailLater.vo Z12VTailLater.glob .Z12VTailLater.aux Z12VTailLater.compile.log)
+ (deps (sandbox none) "Z12VTailLater.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VTailLater.json" %{bin:rocq} (include Z12VTailLater.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VTailLater.json")))
+
+(rule (target "Z12VZB00.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VZB00.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VZB00.vo Z12VZB00.glob .Z12VZB00.aux Z12VZB00.compile.log)
+ (deps (sandbox none) "Z12VZB00.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB00.json" %{bin:rocq} (include Z12VZB00.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB00.json")))
+
+(rule (target "Z12VZB01.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VZB01.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VZB01.vo Z12VZB01.glob .Z12VZB01.aux Z12VZB01.compile.log)
+ (deps (sandbox none) "Z12VZB01.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB01.json" %{bin:rocq} (include Z12VZB01.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB01.json")))
+
+(rule (target "Z12VZB02.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VZB02.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VZB02.vo Z12VZB02.glob .Z12VZB02.aux Z12VZB02.compile.log)
+ (deps (sandbox none) "Z12VZB02.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB02.json" %{bin:rocq} (include Z12VZB02.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB02.json")))
+
+(rule (target "Z12VZB10.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VZB10.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VZB10.vo Z12VZB10.glob .Z12VZB10.aux Z12VZB10.compile.log)
+ (deps (sandbox none) "Z12VZB10.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB10.json" %{bin:rocq} (include Z12VZB10.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB10.json")))
+
+(rule (target "Z12VZB11.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VZB11.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VZB11.vo Z12VZB11.glob .Z12VZB11.aux Z12VZB11.compile.log)
+ (deps (sandbox none) "Z12VZB11.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB11.json" %{bin:rocq} (include Z12VZB11.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB11.json")))
+
+(rule (target "Z12VZB12.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VZB12.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VZB12.vo Z12VZB12.glob .Z12VZB12.aux Z12VZB12.compile.log)
+ (deps (sandbox none) "Z12VZB12.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB12.json" %{bin:rocq} (include Z12VZB12.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB12.json")))
+
+(rule (target "Z12VZB20.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VZB20.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VZB20.vo Z12VZB20.glob .Z12VZB20.aux Z12VZB20.compile.log)
+ (deps (sandbox none) "Z12VZB20.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB20.json" %{bin:rocq} (include Z12VZB20.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB20.json")))
+
+(rule (target "Z12VZB21.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VZB21.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VZB21.vo Z12VZB21.glob .Z12VZB21.aux Z12VZB21.compile.log)
+ (deps (sandbox none) "Z12VZB21.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB21.json" %{bin:rocq} (include Z12VZB21.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB21.json")))
+
+(rule (target "Z12VZB22.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VZB22.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VZB22.vo Z12VZB22.glob .Z12VZB22.aux Z12VZB22.compile.log)
+ (deps (sandbox none) "Z12VZB22.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB22.json" %{bin:rocq} (include Z12VZB22.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB22.json")))
+
+(rule (target "Z12VZB30.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VZB30.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VZB30.vo Z12VZB30.glob .Z12VZB30.aux Z12VZB30.compile.log)
+ (deps (sandbox none) "Z12VZB30.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB30.json" %{bin:rocq} (include Z12VZB30.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB30.json")))
+
+(rule (target "Z12VZB31.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VZB31.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VZB31.vo Z12VZB31.glob .Z12VZB31.aux Z12VZB31.compile.log)
+ (deps (sandbox none) "Z12VZB31.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB31.json" %{bin:rocq} (include Z12VZB31.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB31.json")))
+
+(rule (target "Z12VZB32.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VZB32.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VZB32.vo Z12VZB32.glob .Z12VZB32.aux Z12VZB32.compile.log)
+ (deps (sandbox none) "Z12VZB32.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB32.json" %{bin:rocq} (include Z12VZB32.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZB32.json")))
+
+(rule (target "Z12VZF0.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VZF0.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VZF0.vo Z12VZF0.glob .Z12VZF0.aux Z12VZF0.compile.log)
+ (deps (sandbox none) "Z12VZF0.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZF0.json" %{bin:rocq} (include Z12VZF0.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZF0.json")))
+
+(rule (target "Z12VZF1.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VZF1.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VZF1.vo Z12VZF1.glob .Z12VZF1.aux Z12VZF1.compile.log)
+ (deps (sandbox none) "Z12VZF1.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZF1.json" %{bin:rocq} (include Z12VZF1.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZF1.json")))
+
+(rule (target "Z12VZF2.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VZF2.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VZF2.vo Z12VZF2.glob .Z12VZF2.aux Z12VZF2.compile.log)
+ (deps (sandbox none) "Z12VZF2.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZF2.json" %{bin:rocq} (include Z12VZF2.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZF2.json")))
+
+(rule (target "Z12VZF3.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VZF3.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VZF3.vo Z12VZF3.glob .Z12VZF3.aux Z12VZF3.compile.log)
+ (deps (sandbox none) "Z12VZF3.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZF3.json" %{bin:rocq} (include Z12VZF3.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZF3.json")))
+
+(rule (target "Z12VZL0.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VZL0.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VZL0.vo Z12VZL0.glob .Z12VZL0.aux Z12VZL0.compile.log)
+ (deps (sandbox none) "Z12VZL0.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZL0.json" %{bin:rocq} (include Z12VZL0.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZL0.json")))
+
+(rule (target "Z12VZL1.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VZL1.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VZL1.vo Z12VZL1.glob .Z12VZL1.aux Z12VZL1.compile.log)
+ (deps (sandbox none) "Z12VZL1.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZL1.json" %{bin:rocq} (include Z12VZL1.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZL1.json")))
+
+(rule (target "Z12VZL2.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VZL2.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VZL2.vo Z12VZL2.glob .Z12VZL2.aux Z12VZL2.compile.log)
+ (deps (sandbox none) "Z12VZL2.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZL2.json" %{bin:rocq} (include Z12VZL2.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZL2.json")))
+
+(rule (target "Z12VZL3.v")
+ (deps "../../../../../theories/Composition/Verdicts/Z12VZL3.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets Z12VZL3.vo Z12VZL3.glob .Z12VZL3.aux Z12VZL3.compile.log)
+ (deps (sandbox none) "Z12VZL3.v" "../../../../config/rocq_actions.py" "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZL3.json" %{bin:rocq} (include Z12VZL3.deps.sexp))
+ (action (run python3 -B %{dep:../../../../config/rocq_actions.py} compile --request "../../../../config/NativeWorld.ZERO12V.Composition.Verdicts.Z12VZL3.json")))
+
+(rule (targets Z12Bindings.deps.sexp Z12DataAll.deps.sexp Z12TopConcrete.deps.sexp Z12VBpcsFirst.deps.sexp Z12VBpcsLater.deps.sexp Z12VBpcstFirst.deps.sexp Z12VBpcstLater.deps.sexp Z12VDimsFirst.deps.sexp Z12VDimsLater.deps.sexp Z12VDimstFirst.deps.sexp Z12VDimstLater.deps.sexp Z12VEmFirst.deps.sexp Z12VEmLater.deps.sexp Z12VHL0.deps.sexp Z12VHL1.deps.sexp Z12VHL2.deps.sexp Z12VHT0.deps.sexp Z12VHT1.deps.sexp Z12VHT2.deps.sexp Z12VPosFirst.deps.sexp Z12VPosLater.deps.sexp Z12VSmBody.deps.sexp Z12VSmFirst.deps.sexp Z12VSmLater.deps.sexp Z12VTailFirst.deps.sexp Z12VTailLater.deps.sexp Z12VZB00.deps.sexp Z12VZB01.deps.sexp Z12VZB02.deps.sexp Z12VZB10.deps.sexp Z12VZB11.deps.sexp Z12VZB12.deps.sexp Z12VZB20.deps.sexp Z12VZB21.deps.sexp Z12VZB22.deps.sexp Z12VZB30.deps.sexp Z12VZB31.deps.sexp Z12VZB32.deps.sexp Z12VZF0.deps.sexp Z12VZF1.deps.sexp Z12VZF2.deps.sexp Z12VZF3.deps.sexp Z12VZL0.deps.sexp Z12VZL1.deps.sexp Z12VZL2.deps.sexp Z12VZL3.deps.sexp)
  (deps (sandbox none) "../../../../config/native_layout.py" "../../../../config/custom.deps.json")
- (action (run python3 -B %{dep:../../../../config/native_layout.py} split --scan "../../../../config/custom.deps.json" Z12Bindings.deps.sexp Z12DataAll.deps.sexp Z12TopConcrete.deps.sexp)))
+ (action (run python3 -B %{dep:../../../../config/native_layout.py} split --scan "../../../../config/custom.deps.json" Z12Bindings.deps.sexp Z12DataAll.deps.sexp Z12TopConcrete.deps.sexp Z12VBpcsFirst.deps.sexp Z12VBpcsLater.deps.sexp Z12VBpcstFirst.deps.sexp Z12VBpcstLater.deps.sexp Z12VDimsFirst.deps.sexp Z12VDimsLater.deps.sexp Z12VDimstFirst.deps.sexp Z12VDimstLater.deps.sexp Z12VEmFirst.deps.sexp Z12VEmLater.deps.sexp Z12VHL0.deps.sexp Z12VHL1.deps.sexp Z12VHL2.deps.sexp Z12VHT0.deps.sexp Z12VHT1.deps.sexp Z12VHT2.deps.sexp Z12VPosFirst.deps.sexp Z12VPosLater.deps.sexp Z12VSmBody.deps.sexp Z12VSmFirst.deps.sexp Z12VSmLater.deps.sexp Z12VTailFirst.deps.sexp Z12VTailLater.deps.sexp Z12VZB00.deps.sexp Z12VZB01.deps.sexp Z12VZB02.deps.sexp Z12VZB10.deps.sexp Z12VZB11.deps.sexp Z12VZB12.deps.sexp Z12VZB20.deps.sexp Z12VZB21.deps.sexp Z12VZB22.deps.sexp Z12VZB30.deps.sexp Z12VZB31.deps.sexp Z12VZB32.deps.sexp Z12VZF0.deps.sexp Z12VZF1.deps.sexp Z12VZF2.deps.sexp Z12VZF3.deps.sexp Z12VZL0.deps.sexp Z12VZL1.deps.sexp Z12VZL2.deps.sexp Z12VZL3.deps.sexp)))

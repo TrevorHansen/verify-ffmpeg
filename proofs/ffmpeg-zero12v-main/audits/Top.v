@@ -81,3 +81,10 @@ From NativeWorld.ZERO12V.Composition.Verdicts Require Import Z12DataAll Z12TopCo
 Require NativeWorld.ZERO12V.Composition.Verdicts.Z12Bindings.
 Definition ZERO12V_TOP_CONCRETE : V_POS_FIRST Z12DataAll -> V_POS_LATER Z12DataAll -> V_HL0 Z12DataAll -> V_HL1 Z12DataAll -> V_HL2 Z12DataAll -> V_SM_FIRST Z12DataAll -> V_SM_LATER Z12DataAll -> V_SM_BODY Z12DataAll -> V_EM_FIRST Z12DataAll -> V_EM_LATER Z12DataAll -> V_DIMS_FIRST Z12DataAll -> V_DIMS_LATER Z12DataAll -> V_DIMST_FIRST Z12DataAll -> V_DIMST_LATER Z12DataAll -> V_BPCS_FIRST Z12DataAll -> V_BPCS_LATER Z12DataAll -> V_BPCST_FIRST Z12DataAll -> V_BPCST_LATER Z12DataAll -> V_TAIL_FIRST Z12DataAll -> V_TAIL_LATER Z12DataAll -> V_HT0 Z12DataAll -> V_HT1 Z12DataAll -> V_HT2 Z12DataAll -> V_ZF0 Z12DataAll -> V_ZF1 Z12DataAll -> V_ZF2 Z12DataAll -> V_ZF3 Z12DataAll -> V_ZL0 Z12DataAll -> V_ZL1 Z12DataAll -> V_ZL2 Z12DataAll -> V_ZL3 Z12DataAll -> V_ZB00 Z12DataAll -> V_ZB01 Z12DataAll -> V_ZB02 Z12DataAll -> V_ZB10 Z12DataAll -> V_ZB11 Z12DataAll -> V_ZB12 Z12DataAll -> V_ZB20 Z12DataAll -> V_ZB21 Z12DataAll -> V_ZB22 Z12DataAll -> V_ZB30 Z12DataAll -> V_ZB31 Z12DataAll -> V_ZB32 Z12DataAll -> Statements.plain_halts /\ (forall image : NativeRunImage, @zero12v_contract_exact_on image RIa BdA (fun _ => True)) :=
  NativeWorld.ZERO12V.Composition.Verdicts.Z12TopConcrete.zero12v_top_concrete.
+
+Require NativeWorld.ZERO12V.Final.ZERO12VVerified.
+
+Definition ZERO12V_FULL :
+  Statements.plain_halts /\
+  (forall image : NativeRunImage, @zero12v_contract_exact_on image RIa BdA (fun _ => True)) :=
+  NativeWorld.ZERO12V.Final.ZERO12VVerified.zero12v_verified.
