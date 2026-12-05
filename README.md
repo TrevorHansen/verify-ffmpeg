@@ -17,7 +17,7 @@ working tree. It is not synchronised automatically.
 | Decoder | Folder | FFmpeg | Status |
 | --- | --- | --- | --- |
 | VNULL (null video decoder) | `proofs/ffmpeg-vnull/` | `bcbc18326497` | **Proved** for the pinned binary and scope. `vnull_plain_halts_final` (`theories/Final/Native/VExactFinal.v`) proves `plain_halts` and exact per-call no-leak with no premises. |
-| ZERO12V (`012v`) | `proofs/ffmpeg-zero12v-main/` | `9a9f834f0d3c` | **Conditional, not proved.** `zero12v_top` concludes `plain_halts` and exact per-call no-leak, conditional on 43 named certificate verdicts. All 43 certificates are accepted by a native checker (executable evidence, not proof); none has been checked by the Rocq kernel in this root. |
+| ZERO12V (`012v`) | `proofs/ffmpeg-zero12v-main/` | `9a9f834f0d3c` | **Full verification pending.** The public audit requires `ZERO12V_FULL`. It checks all 43 certificate verdicts for the shipped image and applies them to `zero12v_top` to obtain termination and exact per-call no-leak. |
 
 Both use LPS `c0dd863a0f8f` and are scoped to the plain (unsanitised) static
 ELF, command-line inputs below 256 MiB, and the harness's own caps. Allowed
@@ -95,8 +95,7 @@ ZERO12V's image data. It does not compile the proofs.
 
 ### What has been run
 
-The full build and audits were run in the working tree before export; they
-have not been repeated on this export. In the Docker image the quick check
-passes for both decoders, and the full verification was started for each and
-compiled without error before being stopped; it has not been run to the end
-there.
+A clean checkout of the earlier export at `d778d525` passed all five VNULL
+audits and all four conditional ZERO12V audits outside Docker. The current
+ZERO12V verification adds a premise-free endpoint. Its first complete Docker
+run is pending.

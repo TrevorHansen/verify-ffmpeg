@@ -8,6 +8,7 @@
   "C-statement",
   "D-composition",
   "L-checker",
+  "V-verdicts",
   "G-gates"
  ],
  "layers": {
@@ -200,11 +201,61 @@
     "theories/Harness/NativeExecution/CertLazy/"
    ],
    "role": "Additive checker-body equalities and coverage audits; imports existing concrete rule tables and composition statement heads. No new machine contract."
+  },
+  "V-verdicts": {
+   "paths": [
+    "theories/Composition/Verdicts/Z12VBpcsFirst.v",
+    "theories/Composition/Verdicts/Z12VBpcsLater.v",
+    "theories/Composition/Verdicts/Z12VBpcstFirst.v",
+    "theories/Composition/Verdicts/Z12VBpcstLater.v",
+    "theories/Composition/Verdicts/Z12VDimsFirst.v",
+    "theories/Composition/Verdicts/Z12VDimsLater.v",
+    "theories/Composition/Verdicts/Z12VDimstFirst.v",
+    "theories/Composition/Verdicts/Z12VDimstLater.v",
+    "theories/Composition/Verdicts/Z12VEmFirst.v",
+    "theories/Composition/Verdicts/Z12VEmLater.v",
+    "theories/Composition/Verdicts/Z12VHL0.v",
+    "theories/Composition/Verdicts/Z12VHL1.v",
+    "theories/Composition/Verdicts/Z12VHL2.v",
+    "theories/Composition/Verdicts/Z12VHT0.v",
+    "theories/Composition/Verdicts/Z12VHT1.v",
+    "theories/Composition/Verdicts/Z12VHT2.v",
+    "theories/Composition/Verdicts/Z12VPosFirst.v",
+    "theories/Composition/Verdicts/Z12VPosLater.v",
+    "theories/Composition/Verdicts/Z12VSmBody.v",
+    "theories/Composition/Verdicts/Z12VSmFirst.v",
+    "theories/Composition/Verdicts/Z12VSmLater.v",
+    "theories/Composition/Verdicts/Z12VTailFirst.v",
+    "theories/Composition/Verdicts/Z12VTailLater.v",
+    "theories/Composition/Verdicts/Z12VZB00.v",
+    "theories/Composition/Verdicts/Z12VZB01.v",
+    "theories/Composition/Verdicts/Z12VZB02.v",
+    "theories/Composition/Verdicts/Z12VZB10.v",
+    "theories/Composition/Verdicts/Z12VZB11.v",
+    "theories/Composition/Verdicts/Z12VZB12.v",
+    "theories/Composition/Verdicts/Z12VZB20.v",
+    "theories/Composition/Verdicts/Z12VZB21.v",
+    "theories/Composition/Verdicts/Z12VZB22.v",
+    "theories/Composition/Verdicts/Z12VZB30.v",
+    "theories/Composition/Verdicts/Z12VZB31.v",
+    "theories/Composition/Verdicts/Z12VZB32.v",
+    "theories/Composition/Verdicts/Z12VZF0.v",
+    "theories/Composition/Verdicts/Z12VZF1.v",
+    "theories/Composition/Verdicts/Z12VZF2.v",
+    "theories/Composition/Verdicts/Z12VZF3.v",
+    "theories/Composition/Verdicts/Z12VZL0.v",
+    "theories/Composition/Verdicts/Z12VZL1.v",
+    "theories/Composition/Verdicts/Z12VZL2.v",
+    "theories/Composition/Verdicts/Z12VZL3.v",
+    "theories/Final/ZERO12VVerified.v"
+   ],
+   "role": "Concrete walk verdict proofs and their application to the conditional top theorem"
   }
  },
  "no_direct_model": [
   "C-statement",
-  "D-composition"
+  "D-composition",
+  "V-verdicts"
  ],
  "model_import_exceptions": {
   "theories/Harness/NativeExecution/ZERO12VHI.v": "VNULL's VnullHI form: word_mem/mbyte over model memory; would need a ProofKit memory-view interface",
@@ -295,7 +346,8 @@
   "C-statement",
   "D-composition",
   "K-codec",
-  "L-checker"
+  "L-checker",
+  "V-verdicts"
  ],
  "literal_exceptions": {
   "theories/Harness/NativeExecution/Canon/LibCropD.v": [

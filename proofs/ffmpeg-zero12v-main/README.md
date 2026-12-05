@@ -1,8 +1,10 @@
 # ZERO12V (`zero12v`, `ffmpeg_AV_CODEC_ID_ZERO12V_fuzzer`) on FFmpeg `9a9f834f0d3c` and LPS `c0dd863a`
 
-Current-status record, layout and commands for this root. Maintained root created 2026-11-30 under the owner's
-authorisation ("Yes, please create 012vs maintained root", B155) from the scratch world `runs/zero12v-world-root/`
-(job `runs/z12-root/`, report `runs/z12-root/ROOT-REPORT.md`).
+For Docker verification commands, see the [repository README](../../README.md#verifying-with-docker).
+The public verification target is `ZERO12V_FULL` in [audits/Top.v](audits/Top.v).
+It requires termination and exact per-call no-leak for the pinned binary with
+zero pending certificate premises. The first complete Docker check of this
+endpoint is pending.
 
 ## Source code
 
@@ -11,7 +13,9 @@ Paths from the root of the FFmpeg repository at `9a9f834f0d3c`:
 - Decoder: `libavcodec/012v.c` (`ff_zero12v_decoder`; `zero12v_decode_init`, `zero12v_decode_frame`)
 - Fuzzer harness: `tools/target_dec_fuzzer.c`
 
-## Status
+## Origin of the conditional theorem
+
+The following records describe the original proof workspace and its conditional result. The public export adds the 43 verdict sources in `theories/Composition/Verdicts/` and applies them in `theories/Final/ZERO12VVerified.v`.
 
 **Complete at the native standard (2026-12-01, independent root review la76), with 43 kernel-verdict premises
 pending. Not proved.** In the words of AGENTS.md: accepted natively, verdicts pending. The label was first given on
@@ -60,10 +64,10 @@ Gates of the native standard (GOAL.md) and where each is recorded:
 | Stage 7 later-call and harness-entry witnesses | `zero12v_later_call_witness`, `zero12v_entry_witness` Qed (scratch); review la57: sound | `../../runs/z12-witness3/WITNESS.md`, `../../runs/z12-witness3/entry/ENTRY-WITNESS.md`, `../../runs/z12-witness-review2-la57/REPORT.md` |
 | Stage 7 witnesses under Dune (rule 9) | the three witnesses and `entry_fires`, `dpre_fires`, `fs0_instance` build under Dune in a private copy of this root (only Require lines changed; assumptions as reviewed); la76: the reviewed theorems, unchanged | `../../runs/z12-native-gates/HANDBACK.md`, `witness-sources.json`, `witness-endpoints.json`, `witness-require.diff`, `logs/z12ng-build1.log`; build `../../runs/dune-build/ffmpeg-zero12v-main/z12ng/` |
 | Stage 7 internal cuts and loop invariants | 159 rows: 100 derived (kernel-checked), 37 derived through a named pending verdict, 14 satisfiability lemma (incl. `ZRowSat.zero12v_row_invariant_sat`, closed), 8 OPEN RISK OF VACUITY that la76 found not blocking (four off the closed path; four refusal legs of `GBpre_jP` and their callee preconditions, whose success leg is witnessed). "Entered" means a conditional predecessor derivation, not native reachability | `../../runs/z12-native-gates/CUT-ACCOUNTING.tsv`, `CUT-ACCOUNTING.NOTE.md`; review `../../runs/z12-root-review-la76/REPORT.md` |
-| Independent review of this root | native standard met after two record fixes (applied 2026-12-01); fresh `top_premises --check-readme` passes; no theorem defect | `../../runs/z12-root-review-la76/REPORT.md` |
+| Independent review of this root | native standard met after two record fixes (applied 2026-12-01); premise list checked; no theorem defect | `../../runs/z12-root-review-la76/REPORT.md` |
 | Allocation order at the first decode call | recorded, equal to the witness's order (executable evidence) | `../../runs/z12-allocorder/ALLOCORDER.md` |
 | Four exact audits of this root | all four pass (renewed 2026-12-02 after the premise doc-string regeneration, `check.py --verify`): core 890, readonly 740, runtime-core 932, top 1652 recursive objects (unchanged); fresh strict assumption queries pass, within the 16 allowed names | `../../runs/z12-baseline/receipts/` (`finish_root.py --collect-receipts` from the private build z12bl; unit log `../../runs/z12-baseline/logs/verify.log`, job `../../runs/z12-baseline/job-verify/`); earlier receipts `../../runs/z12-share-trim/receipts/` (2026-12-02, after the B227 data regeneration, before the doc strings), `../../runs/z12-root-lazy/receipts/` (2026-12-02, before the regeneration), `../../runs/z12-root/receipts/` (2026-11-30) |
-| README premise block against the compiled top | agrees: 43 premises (2026-12-02 after the premise doc-string regeneration, build identity `../../runs/z12-baseline/identity.json` from the top receipt; premise report equal to the one before (sha256 7de6cb58…) in theorem, type, the 43 names and statements and the 16 assumptions; only the 30 regenerated doc strings differ, new sha256 4c4aa850…) | `top_premises.py --check-readme` (commands below) |
+| README premise block against the compiled top | agrees: 43 premises (2026-12-02 after the premise doc-string regeneration, build identity `../../runs/z12-baseline/identity.json` from the top receipt; premise report equal to the one before (sha256 7de6cb58…) in theorem, type, the 43 names and statements and the 16 assumptions; only the 30 regenerated doc strings differ, new sha256 4c4aa850…) | original workspace premise-list check |
 
 Scope card (generated by `tools/proofkit-integration/scope-card/scope_card.py` with `specs/zero12v.json`, 0 UNKNOWN
 fields; it cites the scratch world's paths, and its "proof_status" field quotes old scratch text):
@@ -85,7 +89,7 @@ fields; it cites the scratch world's paths, and its "proof_status" field quotes 
 ## Exact premises
 
 Each premise is a pending kernel verdict. The block is source-derived from `theories/Composition/ZERO12VPremises.v`
-and checked against the compiled top with `top_premises.py --check-readme`.
+and was checked against the compiled conditional theorem during export.
 
 <!-- generated by tools/ffmpeg-main/top_premises.py from the compiled zero12v_top; do not edit -->
 43 premises of `NativeWorld.ZERO12V.Final.ZERO12VFinal.zero12v_top`:
@@ -241,42 +245,4 @@ The 43 verdicts are to be checked through the early-stopping checker: each verdi
 `From <prefix>.NativeWorld.Exp.CertLazy Require Import LazyVerdict.` and `lazy_goal.` as the first tactic of its
 proof; the verdict statements `V_* Z12DataAll` and the top theorem are unchanged (transform `lazy_verdict` in
 `../../runs/z12-lazy2/scripts/replay2.py`). Installed 2026-12-02 from the shared template (commit c15b3021) by
-`../../runs/z12-root-lazy/`; the coverage gate is part of every rebuild of this directory (commands below).
-
-Commands, from the repository root, with a fresh job directory each time:
-
-```sh
-export PATH=<opam switch>/bin:$PATH
-export DUNE_CACHE_ROOT=<dune cache directory>
-ulimit -s unlimited
-R=in-progress-proofs/ffmpeg-zero12v-main
-# after adding or changing a module: module map, manifest, recipes; then lint
-(cd $R && python3 ../../tools/ffmpeg-main/retarget_decoder_next.py --dest . --refresh)
-python3 tools/proof-kit/native_layers.py --root $R
-# full root gate (source checks and the four exact audits) in a private build
-python3 tools/ffmpeg-main/agent_build.py --job-dir <fresh-job> --exec -- \
-  python3 tools/ffmpeg-main/agent_build.py --root $R --name <name> --run -- python3 check.py --verify -j 2
-# receipts, build identity, premise block
-python3 tools/proofkit-integration/root-finish/finish_root.py --root $R --collect-receipts runs/dune-build/ffmpeg-zero12v-main/<name>/default <fresh-receipt-dir>
-python3 tools/proofkit-integration/root-finish/build_identity.py --root $R --build-default runs/dune-build/ffmpeg-zero12v-main/<name>/default --receipt <fresh-receipt-dir>/top-validation.json --output <fresh-identity.json>
-python3 tools/ffmpeg-main/top_premises.py --root $R --build-default runs/dune-build/ffmpeg-zero12v-main/<name>/default --build-identity <fresh-identity.json> --check-readme
-# regenerate the binding gate (outputs must be fresh files)
-PYTHONPATH=tools/proof-kit PROOFKIT_COMPOSITION_WORKSPACE=$PWD python3 -B -m composition.bind_heads \
-  --data runs/z12-share-trim/rbind/zero12v.json --exports runs/z12-share-trim/rbind/EXPORTS.root.json \
-  --data-out <fresh>/Z12BindingData.v --out <fresh>/Z12Bindings.v
-```
-
-Early-stopping checker: coverage gate (both checks required; the clean gate must return 0, the control 1):
-
-```sh
-python3 tools/ffmpeg-main/agent_build.py --job-dir <fresh-job> --root $R --name <name> -j 1 \
-  assembly/NativeWorld/Exp/CertLazy/Audit.vo assembly/NativeWorld/Exp/CertLazy/AuditControl.vo
-python3 tools/proof-kit/lazy_check_audit.py runs/dune-build/ffmpeg-zero12v-main/<name>/default/assembly/NativeWorld/Exp/CertLazy/Audit.compile.log         # 0
-python3 tools/proof-kit/lazy_check_audit.py runs/dune-build/ffmpeg-zero12v-main/<name>/default/assembly/NativeWorld/Exp/CertLazy/AuditControl.compile.log  # 1 (413 strict pairs)
-```
-
-To discharge a premise at the final campaign: the root-finish baseline `.root-finish-baseline.json` was adopted on
-2026-12-02 from the checked identity `../../runs/z12-share-trim/identity.json` (`../../runs/z12-baseline/`); add the
-verdict module, land it
-with `finish_root.py --land NAME=THEOREM --repin-premise-removal --validate-landing`, refresh, build, re-audit and run `top_premises.py --check-readme`; the top
-gate change is a pure premise removal (PLAYBOOK stage 12).
+`../../runs/z12-root-lazy/`; the original workspace ran an additional checker-coverage diagnostic. The Docker audit builds the verdict proofs that the final theorem uses.

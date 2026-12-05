@@ -7,6 +7,14 @@
  (deps (sandbox none) "ZERO12VFinal.v" "../../../config/rocq_actions.py" "../../../config/NativeWorld.ZERO12V.Final.ZERO12VFinal.json" %{bin:rocq} (include ZERO12VFinal.deps.sexp))
  (action (run python3 -B %{dep:../../../config/rocq_actions.py} compile --request "../../../config/NativeWorld.ZERO12V.Final.ZERO12VFinal.json")))
 
-(rule (targets ZERO12VFinal.deps.sexp)
+(rule (target "ZERO12VVerified.v")
+ (deps "../../../../theories/Final/ZERO12VVerified.v")
+ (action (copy %{deps} %{target})))
+
+(rule (targets ZERO12VVerified.vo ZERO12VVerified.glob .ZERO12VVerified.aux ZERO12VVerified.compile.log)
+ (deps (sandbox none) "ZERO12VVerified.v" "../../../config/rocq_actions.py" "../../../config/NativeWorld.ZERO12V.Final.ZERO12VVerified.json" %{bin:rocq} (include ZERO12VVerified.deps.sexp))
+ (action (run python3 -B %{dep:../../../config/rocq_actions.py} compile --request "../../../config/NativeWorld.ZERO12V.Final.ZERO12VVerified.json")))
+
+(rule (targets ZERO12VFinal.deps.sexp ZERO12VVerified.deps.sexp)
  (deps (sandbox none) "../../../config/native_layout.py" "../../../config/custom.deps.json")
- (action (run python3 -B %{dep:../../../config/native_layout.py} split --scan "../../../config/custom.deps.json" ZERO12VFinal.deps.sexp)))
+ (action (run python3 -B %{dep:../../../config/native_layout.py} split --scan "../../../config/custom.deps.json" ZERO12VFinal.deps.sexp ZERO12VVerified.deps.sexp)))
