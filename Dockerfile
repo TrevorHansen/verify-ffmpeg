@@ -1,7 +1,8 @@
 # Toolchain for checking the proofs in this repository.
 #
 #   docker build -t verify-ffmpeg .
-#   docker run --rm verify-ffmpeg                      # source-integrity checks of both roots (minutes)
+#   docker run --rm verify-ffmpeg                      # full verification of both shipped binaries
+#   docker run --rm verify-ffmpeg source               # quick source and binary integrity checks
 #   docker run --rm verify-ffmpeg verify vnull         # full build and exact audits of one root (many hours,
 #   docker run --rm verify-ffmpeg verify zero12v       #   tens of GiB of memory)
 #

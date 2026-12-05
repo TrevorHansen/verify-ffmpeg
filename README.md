@@ -62,56 +62,36 @@ pinned by digest, which already holds OCaml 4.14.3, Rocq 9.2.0, Dune 3.23.0,
 stdpp, Flocq and rocq-read-file. Nothing is compiled while the image builds;
 the build pulls about 4 GB and copies this repository in.
 
-### 2. Quick check: source integrity (a minute or two)
+### 2. Verify the shipped binaries
 
 ```sh
 docker run --rm verify-ffmpeg
 ```
 
-For both decoders this checks every proof source, model file, tool and binary
-against the SHA-256 hashes in `source-manifest.json`, and rejects `Admitted`,
-`admit` and disabled guard checking. For ZERO12V it also regenerates the Rocq
-image data from the harness binary and compares it byte for byte.
+Exit status 0 requires both binaries to pass. For each decoder, Rocq must check
+termination and exact per-call preservation of live heap blocks with no pending
+certificate premises. The exact audits check the assumptions of those terms
+against the root's allowed list. An export that supplies only a conditional
+theorem fails full verification.
 
-It passes when both decoders end with
-
-```
-PASS: proof-source/resource integrity, pinned model and existing ELF identity
-```
-
-This step compiles nothing, so it shows the files are the intended ones, not
-that the proofs hold.
-
-### 3. Full verification: compile the proofs and run the audits
-
-One decoder per run:
+To select one decoder:
 
 ```sh
 docker run --name verify-vnull verify-ffmpeg verify vnull
 docker run --name verify-zero12v verify-ffmpeg verify zero12v
 ```
 
-Each run repeats the quick check, has Rocq compile every module of that
-decoder (the kernel checks each proof), and then runs the exact audits. An
-audit takes the final theorem, lists every axiom it depends on, and fails if
-any is outside the allowed list in `audits/policy.json` (`classic`, functional
-extensionality and 14 Rocq primitives).
+The default is one build job. Restart an interrupted container with
+`docker start -a verify-vnull` or `docker start -a verify-zero12v`.
 
-It passes when the run exits with status 0 and prints one `PASS:` line per
-audit: five for VNULL, four for ZERO12V. Any failed module or audit stops the
-run with a non-zero status.
+### Optional source and binary integrity check
 
-A pass for ZERO12V means the conditional theorem is checked: `zero12v_top`
-still takes the 43 certificate verdicts as premises (see Status).
+```sh
+docker run --rm verify-ffmpeg source
+```
 
-Options:
-
-- More parallel jobs (the default is 2; each job can need several GiB):
-  `docker run -e JOBS=4 --name verify-vnull verify-ffmpeg verify vnull`
-- Resume after an interruption, keeping what is already compiled:
-  `docker start -a verify-vnull`
-- Remove the container and its build output when done:
-  `docker rm verify-vnull`
+This checks the pinned sources, tools, model and ELF hashes and regenerates
+ZERO12V's image data. It does not compile the proofs.
 
 ### What has been run
 
