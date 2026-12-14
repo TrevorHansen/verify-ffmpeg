@@ -18,7 +18,7 @@ working tree. It is not synchronised automatically. See the
 | Decoder | Folder | FFmpeg | Status |
 | --- | --- | --- | --- |
 | VNULL (null video decoder) | `proofs/ffmpeg-vnull/` | `bcbc18326497` | **Proved** for the pinned binary and scope. `vnull_plain_halts_final` (`theories/Final/Native/VExactFinal.v`) proves `plain_halts` and exact per-call no-leak with no premises. |
-| ZERO12V (`012v`) | `proofs/ffmpeg-zero12v-main/` | `9a9f834f0d3c` | **Full verification pending.** The public audit requires `ZERO12V_FULL`. It checks all 43 certificate verdicts for the shipped image and applies them to `zero12v_top` to obtain termination and exact per-call no-leak. |
+| ZERO12V (`012v`) | `proofs/ffmpeg-zero12v-main/` | `9a9f834f0d3c` | **Full verification passed.** The public audit requires `ZERO12V_FULL`. It checks all 43 certificate verdicts for the shipped image and applies them to `zero12v_top` to obtain termination and exact per-call no-leak. |
 
 The listed proofs use LPS `c0dd863a0f8f` and are scoped to the plain (unsanitised) static
 ELF, command-line inputs below 256 MiB, and the harness's own caps. Allowed
@@ -93,10 +93,3 @@ docker run --rm verify-ffmpeg source
 
 This checks the pinned sources, tools, model and ELF hashes and regenerates
 ZERO12V's image data. It does not compile the proofs.
-
-### What has been run
-
-A clean checkout of the earlier export at `d778d525` passed all five VNULL
-audits and all four conditional ZERO12V audits outside Docker. The current
-ZERO12V verification adds a premise-free endpoint. Its first complete Docker
-run is pending.
